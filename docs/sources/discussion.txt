@@ -1,17 +1,13 @@
 :Product: Forecast Discussion
-:Issued: 2026 Nov 29 0030 UTC
+:Issued: 2026 Nov 29 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity reached low levels. Region 4584 (S10E55, Cao/beta)
-produced a C2.1 flare at 28/0419 UTC, the largest of the period, and
-exhibited slight growth. Regions 4583 (N05E19, Dro/beta) and 4585
-(N10W21, Dao/beta) also exhibited minor development during the period,
-but were ultimately quiet.
-
-No Earth-directed CMEs were observed in available coronagraph imagery.
+Solar activity was at very low levels. No significant changes were
+observed in the three spotted active regions on the visible disk. No
+Earth-directed CMEs were observed in available coronagraph imagery.
 
 .Forecast...
 Solar activity is expected to be very low with a chance for C-flare
@@ -25,17 +21,19 @@ The greater than 10 MeV proton flux was at background levels.
 
 .Forecast...
 The greater than 2 MeV electron flux is expected to be at normal to
-moderate levels on 29 Nov, with high levels likely on 30 Nov-01 Dec. The
-proton flux is expected to remain at background levels through 01 Dec.
+moderate levels on 29 Nov, with high levels likely on 30 Nov - 01 Dec.
+The proton flux is expected to remain at background levels through 01
+Dec.
 
 Solar Wind
 
 .24 hr Summary...
 Solar wind parameters were enhanced this period due to positive polarity
-CH HSS influences. Total field strength reached a peak of 15 nT, and the
-Bz component reached as far south as -11 nT. Solar wind speeds steadily
-increased from a low of 350 km/s to a peak of 590 km/s. Phi was
-variable.
+CH HSS influences. Total field strength reached a peak of 12 nT early in
+the reporting period. The Bz component was observed as far south as -9
+nT. Solar wind speeds decreased from a peak of 590 km/s to ~400 km/s by
+29/1200 UTC. Phi angle was predominantly oriented in the positive solar
+sector.
 
 .Forecast...
 The solar wind environment is expected to remain enhanced over 29-30 Nov
@@ -49,8 +47,7 @@ The geomagnetic field reached G1 (Minor) geomagnetic storm levels this
 period due to positive polarity CH HSS influences.
 
 .Forecast...
-The geomagnetic field is expected to reach G1 (Minor) geomagnetic storm
-levels early on 29 Nov, with quiet to unsettled levels likely on 30 Nov,
-as positive polarity CH HSS influences gradually weaken and subside.
-Quiet levels are expected to prevail on 01 Dec with the return of
-ambient solar wind conditions.
+The geomagnetic field is likely to reach active levels late on 29 Nov,
+with quiet to unsettled levels likely on 30 Nov, as positive polarity CH
+HSS influences gradually weaken and subside. Quiet levels are expected
+to prevail on 01 Dec with the return of ambient solar wind conditions.
