@@ -1,16 +1,16 @@
 {
-  "generated_utc": "2026-11-28T13:12:42+00:00",
+  "generated_utc": "2026-12-03T04:12:49+00:00",
   "status": "ras",
   "test": false,
-  "saturday": "2026-11-28",
-  "kp_max": 3.0,
+  "saturday": "2026-12-05",
+  "kp_max": 3.67,
   "recommendation": {
-    "site": "Grindavík",
-    "score": 0.310624590542748
+    "site": "Tromsø",
+    "score": 0.35213333333333335
   },
-  "data_generated_utc": "2026-11-28T13:11:52.632420+00:00",
-  "title": "RAS aurores : Kp max nuit de samedi = 3, pas d'envoi.",
-  "summary": "Pour la nuit du 28/11 au 29/11 (ce soir), le NOAA prévoit un Kp maximal de 3, sous le seuil de 4 : pas d'analyse détaillée.",
+  "data_generated_utc": "2026-12-03T04:12:00.650475+00:00",
+  "title": "RAS aurores : Kp max nuit de samedi = 3,67, pas d'envoi.",
+  "summary": "Le NOAA prévoit un Kp maximal de 3,67 pour la nuit du samedi 5 au dimanche 6 décembre (nuit encore partiellement couverte par le bulletin), sous le seuil de 4 : pas d'analyse détaillée.",
   "sections": [],
   "sources": []
 }
