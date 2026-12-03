@@ -1,61 +1,67 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 02 0030 UTC
+:Issued: 2026 Dec 03 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity continued at low levels, with 3 active regions on the
-visible disk. There were three C1 flares from a region beyond the ESE
-limb. Regions 4583 (N05W21, Cso/beta) and 4584 (S10E16, Dsi/beta)
-developed some intermediary spots and more mature penumbras, while
-Region 4585 (N10W61, Cso/beta) remained stable during the period. Region
-4584 was the main source of the on-disk activity and was responsible for
-a B9.0 at 01/0724 UTC. The X-ray background flux remained slightly
-elevated after this flare.
+Solar activity reached moderate levels, with an M1.1 flare at 02/1508
+UTC from the southeast limb; the region responsible is just beginning to
+rotate on and will be numbered next period when there is enough imagery
+to make a preliminary classification. Region 4583 (N06W35,
+Csi/beta-gamma) produced a C9.1/1f at 02/1116 UTC as it rapidly
+developed new intermediary spots and became more complex magnetically.
+Two new regions were numbered this period: Region 4586 (S03W36,
+Axx/alpha) and Region 4587 (S04E75, Hsx/alpha), the later of which also
+produced C-level activity this period.
 
-Associated with the B9.0 flare, a narrow eruption was observed in the
-GOES/SUVI and LASO coronagraph imagery. Analysis of this CME determined
-the ejecta to be behind Earths orbit. No other potentially
-Earth-directed CMEs were observed.
+No Earth-directed CMEs were observed in the available coronagraph
+imagery.
 
 .Forecast...
-Solar activity is expected to remain low on 02-04 Dec.
+Solar activity is expected to remain at low levels, with a chance for
+moderate (R1-R2/Minor-Moderate) activity, on 03-05 Dec.
 
 Energetic Particle
 
 .24 hr Summary...
 The greater than 2 MeV electron flux reached high levels with a peak
-flux of 4,650 pfu at 01/1545 UTC. The greater than 10 MeV proton flux
+flux of 2,425 pfu at 02/1305 UTC. The greater than 10 MeV proton flux
 remained at background levels.
 
 .Forecast...
 The greater than 2 MeV electron flux is expected to continue reaching
-high levels through 03 Dec, decreasing to normal-moderate levels on 04
-Dec. The proton flux is expected to remain at background levels on 02-04
-Dec.
+high levels through 03 Dec, then decreasing to normal-moderate levels on
+04-05 Dec. The proton flux is expected to remain at background levels on
+03-05 Dec.
 
 Solar Wind
 
 .24 hr Summary...
-Solar wind parameters reflected undisturbed conditions near Earth. Total
-field strength was at or below 5 nT with the north-south Bz component
-mostly neutral (near zero). Solar wind speeds averaged < 350 km/s. Phi
-angle was mostly positive (away from the Sun) in the past 24h.
+Solar wind parameters reflected undisturbed conditions until about
+02/0300 UTC, when a weak transient arrived near Earth. Total
+Interplanetary Magnetic Field (IMF) strength was elevated from about 5
+nT to 10 nT levels by roughly 02/0740 UTC, before slowly decreasing to 5
+nT by the end of the reporting period. The IMF north-south Bz component
+oscillated between -6 nT to 8 nT. Solar wind speeds slowly increased
+from 300 km/s to ~480 km/s at approximately 02/1700 UTC, then began
+decreasing, ending the period at ~425 km/s. Phi angle was predominantly
+negative (towards the Sun).
 
 .Forecast...
 The solar wind environment is expected to continue mostly at nominal
-levels over 02 - 03 Dec and the beginning of 04 Dec. Enhanced parameters
-are possible later on 04 Dec due to the initial effects of a negative
+levels or slightly disturbed through 03 Dec. Enhanced solar wind
+parameters are anticipated on 04-05 Dec due to the arrival of a negative
 coronal hole high speed stream (-CH HSS).
 
 Geospace
 
 .24 hr Summary...
-The geomagnetic activity was at quiet levels during the reported period.
+The geomagnetic activity was at quiet levels during the reporting
+period.
 
 .Forecast...
-The geomagnetic activity is expected to remain mostly quiet on 02 Dec -
-03 Dec. Unsettled to active periods are expected on 04 Dec, with
-possible isolated periods of G1 (Minor) storm levels late in the UTC day
-due to the initial impact of a -CH HSS.
+The geomagnetic activity is expected to remain mostly quiet on 03 Dec.
+Unsettled to active periods are expected on 04-05 Dec, with possible
+isolated periods of G1 (Minor) storm levels due to the arrival of a -CH
+HSS.
