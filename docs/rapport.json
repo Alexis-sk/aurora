@@ -1,16 +1,16 @@
 {
-  "generated_utc": "2026-12-03T13:13:25+00:00",
+  "generated_utc": "2026-12-04T04:11:46+00:00",
   "status": "ras",
   "test": false,
   "saturday": "2026-12-05",
   "kp_max": 3.67,
   "recommendation": {
     "site": "Tromsø",
-    "score": 0.3588
+    "score": 0.38546666666666674
   },
-  "data_generated_utc": "2026-12-03T13:12:36.925851+00:00",
+  "data_generated_utc": "2026-12-04T04:10:55.783870+00:00",
   "title": "RAS aurores : Kp max nuit de samedi = 3,67, pas d'envoi.",
-  "summary": "Pour la nuit du 05/12 au 06/12, le NOAA prévoit un Kp maximal de 3,67, sous le seuil de 4 : pas d'analyse ni d'alerte.",
+  "summary": "Pour la nuit du 05/12 au 06/12, le NOAA prévoit un Kp maximal de 3,67, sous le seuil de 4 : aucune analyse n'est faite (l'étape de déploiement de la page a échoué pendant ce run, mais les données ont bien été mises à jour dans le dépôt).",
   "sections": [],
   "sources": []
 }
