@@ -1,19 +1,16 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 04 0030 UTC
+:Issued: 2026 Dec 04 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity reached moderate levels. Region 4588 (S11E72, Hax/alpha)
-produced an M1.0 (R1-Minor) at 03/0520 UTC, the largest of the period,
-as the region rotated into view from the SE limb. Region 4583 (N05W50,
-Dai/beta) produced most of the C-class flare activity observed this
-period, including a C8.9/Sf at 03/0925 UTC, and was largely unchanged
-from the pervious reporting period. The remaining regions were stable or
-in decay.
+Solar activity returned to low levels. Only low-level C-class activity
+was observed during the period. A new region emerged in the SE quadrant
+and was assigned Region 4589 (S15W15, Dro/beta). Only minor changes were
+observed in the remained numbered active regions on the visible disk.
 
-No Earth-directed CMEs were observed in the available coronagraph
+No Earth-directed CMEs were identified in the available coronagraph
 imagery.
 
 .Forecast...
@@ -37,20 +34,21 @@ Dec.
 Solar Wind
 
 .24 hr Summary...
-Solar wind parameters were mildly disturbed during the period: The Total
-Interplanetary Magnetic Field (IMF) strength oscillated between 5 and 10
-nT, with the north-south Bz component between +/- 6 nT. Solar wind
-speeds reached 480 km/s levels and decreased to 380 km/s by the end of
-the period. Phi angle remained predominantly negative (towards the Sun).
+Solar wind parameters suggested the onset of influence form a negative
+polarity CH HSS. Total magnetic field strength reached a peak of 12 nT
+and the Bz component reached as far south as -7 nT. Solar wind speeds
+increased from ~400 km/s to ~600 km/s after 04/0430 UTC. Phi angle was
+predominantly oriented in the negative solar sector following the
+increase in solar wind speeds.
 
 .Forecast...
 The solar wind environment is expected to be enhanced over 04-06 Dec due
-to the anticipated influence of a recurrent negative polarity CH HSS.
+to the continued influence of a recurrent negative polarity CH HSS.
 
 Geospace
 
 .24 hr Summary...
-The geomagnetic activity was quiet.
+The geomagnetic activity was quiet to unsettled.
 
 .Forecast...
 Periods of G1 (Minor) geomagnetic storming are likely on 04-05 Dec, with
