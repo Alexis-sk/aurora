@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-03T15:55:51.338624+00:00",
- "noaa_issued": "2026-12-03T12:30:00+00:00",
+ "generated_utc": "2026-12-04T04:10:55.783870+00:00",
+ "noaa_issued": "2026-12-04T00:30:00+00:00",
  "saturday": {
   "date": "2026-12-05",
   "kp_max": 3.67,
   "site_scores": {
-   "tromso": 0.38813333333333333,
+   "tromso": 0.38546666666666674,
    "grindavik": 0.3468
   },
-  "noaa_slots": 3,
+  "noaa_slots": 6,
   "slots": [
    {
     "start": "2026-12-05T15:00:00+00:00",
-    "kp": 3.33,
+    "kp": 2.67,
     "gfz": {
      "median": 3.333333,
      "q25": 3.0,
@@ -27,41 +27,41 @@
       "clouds_max": 100,
       "clouds_mean": 100.0,
       "clouds_low": 100.0,
-      "clouds_mid": 98.3,
-      "clouds_high": 43.0,
-      "precip_mm": 1.7,
-      "wind_kmh": 29.6,
-      "gust_kmh": 57.2,
-      "temp_c": 6.4,
+      "clouds_mid": 99.7,
+      "clouds_high": 42.0,
+      "precip_mm": 1.4,
+      "wind_kmh": 27.8,
+      "gust_kmh": 53.6,
+      "temp_c": 6.2,
       "models": {
        "metno_seamless": 100.0,
        "ecmwf_ifs": 100.0,
-       "icon_seamless": 99.0
+       "icon_seamless": 100.0
       },
-      "model_spread": 1.0,
+      "model_spread": 0.0,
       "agreement": "bon",
       "moon_alt": -30.676128090954787,
       "moon_up_frac": 0.0,
       "dark": true,
-      "score": 0.33320000000000005
+      "score": 0.3068
      },
      "grindavik": {
       "clouds_min": 100,
       "clouds_max": 100,
       "clouds_mean": 100.0,
-      "clouds_low": 98.0,
-      "clouds_mid": 83.7,
-      "clouds_high": 100.0,
-      "precip_mm": 0.8,
-      "wind_kmh": 40.7,
-      "gust_kmh": 69.5,
-      "temp_c": 7.0,
+      "clouds_low": 74.7,
+      "clouds_mid": 91.0,
+      "clouds_high": 92.7,
+      "precip_mm": 0.2,
+      "wind_kmh": 48.1,
+      "gust_kmh": 81.0,
+      "temp_c": 7.2,
       "models": {
        "dmi_seamless": 100.0,
-       "ecmwf_ifs": 100.0,
+       "ecmwf_ifs": 98.0,
        "icon_seamless": 99.7
       },
-      "model_spread": 0.3,
+      "model_spread": 2.0,
       "agreement": "bon",
       "moon_alt": -15.93335259768444,
       "moon_up_frac": 0.0,
@@ -74,27 +74,27 @@
     "start": "2026-12-05T18:00:00+00:00",
     "kp": 3.67,
     "gfz": {
-     "median": 3.333333,
+     "median": 3.0,
      "q25": 3.0,
      "q75": 3.333333,
      "min": 2.666666,
-     "max": 3.666666
+     "max": 4.0
     },
     "moon_illum": 9.7,
     "sites": {
      "tromso": {
-      "clouds_min": 93,
+      "clouds_min": 89,
       "clouds_max": 100,
-      "clouds_mean": 97.66666666666667,
-      "clouds_low": 100.0,
-      "clouds_mid": 97.7,
-      "clouds_high": 2.3,
-      "precip_mm": 1.9,
-      "wind_kmh": 17.3,
-      "gust_kmh": 40.3,
-      "temp_c": 5.8,
+      "clouds_mean": 96.33333333333333,
+      "clouds_low": 99.7,
+      "clouds_mid": 92.0,
+      "clouds_high": 0.7,
+      "precip_mm": 2.3,
+      "wind_kmh": 19.9,
+      "gust_kmh": 39.2,
+      "temp_c": 5.5,
       "models": {
-       "metno_seamless": 97.7,
+       "metno_seamless": 96.3,
        "ecmwf_ifs": 100.0,
        "icon_seamless": 94.3
       },
@@ -103,25 +103,25 @@
       "moon_alt": -39.5030240270778,
       "moon_up_frac": 0.0,
       "dark": true,
-      "score": 0.35613333333333336
+      "score": 0.3614666666666667
      },
      "grindavik": {
       "clouds_min": 100,
       "clouds_max": 100,
       "clouds_mean": 100.0,
-      "clouds_low": 65.0,
-      "clouds_mid": 97.7,
-      "clouds_high": 100.0,
-      "precip_mm": 0.0,
-      "wind_kmh": 48.8,
-      "gust_kmh": 74.2,
-      "temp_c": 7.5,
+      "clouds_low": 56.0,
+      "clouds_mid": 99.7,
+      "clouds_high": 78.0,
+      "precip_mm": 0.8,
+      "wind_kmh": 47.4,
+      "gust_kmh": 79.9,
+      "temp_c": 7.0,
       "models": {
        "dmi_seamless": 100.0,
-       "ecmwf_ifs": 100.0,
+       "ecmwf_ifs": 97.3,
        "icon_seamless": 100.0
       },
-      "model_spread": 0.0,
+      "model_spread": 2.7,
       "agreement": "bon",
       "moon_alt": -34.877455996605086,
       "moon_up_frac": 0.0,
@@ -135,7 +135,7 @@
     "kp": 3.67,
     "gfz": {
      "median": 3.333333,
-     "q25": 3.333333,
+     "q25": 3.0,
      "q75": 3.333333,
      "min": 2.666666,
      "max": 4.0
@@ -143,45 +143,45 @@
     "moon_illum": 9.0,
     "sites": {
      "tromso": {
-      "clouds_min": 82,
-      "clouds_max": 96,
-      "clouds_mean": 89.66666666666667,
-      "clouds_low": 98.3,
-      "clouds_mid": 55.7,
-      "clouds_high": 0.0,
-      "precip_mm": 2.5,
-      "wind_kmh": 17.7,
-      "gust_kmh": 41.5,
+      "clouds_min": 84,
+      "clouds_max": 97,
+      "clouds_mean": 91.0,
+      "clouds_low": 89.7,
+      "clouds_mid": 64.3,
+      "clouds_high": 3.0,
+      "precip_mm": 0.3,
+      "wind_kmh": 18.5,
+      "gust_kmh": 41.0,
       "temp_c": 5.3,
       "models": {
-       "metno_seamless": 89.7,
-       "ecmwf_ifs": 99.3,
-       "icon_seamless": 98.3
+       "metno_seamless": 91.0,
+       "ecmwf_ifs": 96.3,
+       "icon_seamless": 97.0
       },
-      "model_spread": 9.6,
+      "model_spread": 6.0,
       "agreement": "bon",
       "moon_alt": -35.78933747722056,
       "moon_up_frac": 0.0,
       "dark": true,
-      "score": 0.38813333333333333
+      "score": 0.38280000000000003
      },
      "grindavik": {
       "clouds_min": 100,
       "clouds_max": 100,
       "clouds_mean": 100.0,
-      "clouds_low": 84.3,
-      "clouds_mid": 100.0,
-      "clouds_high": 99.3,
-      "precip_mm": 0.6,
-      "wind_kmh": 46.5,
-      "gust_kmh": 74.2,
-      "temp_c": 7.1,
+      "clouds_low": 99.7,
+      "clouds_mid": 90.3,
+      "clouds_high": 74.0,
+      "precip_mm": 0.4,
+      "wind_kmh": 45.7,
+      "gust_kmh": 72.0,
+      "temp_c": 7.5,
       "models": {
        "dmi_seamless": 100.0,
-       "ecmwf_ifs": 100.0,
+       "ecmwf_ifs": 99.3,
        "icon_seamless": 100.0
       },
-      "model_spread": 0.0,
+      "model_spread": 0.7,
       "agreement": "bon",
       "moon_alt": -45.84347155812771,
       "moon_up_frac": 0.0,
@@ -192,10 +192,10 @@
    },
    {
     "start": "2026-12-06T00:00:00+00:00",
-    "kp": null,
+    "kp": 3.67,
     "gfz": {
      "median": 3.333333,
-     "q25": 3.333333,
+     "q25": 3.0,
      "q75": 3.333333,
      "min": 2.666666,
      "max": 4.0
@@ -203,39 +203,39 @@
     "moon_illum": 8.3,
     "sites": {
      "tromso": {
-      "clouds_min": 92,
-      "clouds_max": 100,
-      "clouds_mean": 95.0,
-      "clouds_low": 94.3,
-      "clouds_mid": 63.7,
-      "clouds_high": 41.3,
-      "precip_mm": 2.1,
-      "wind_kmh": 11.7,
-      "gust_kmh": 35.9,
-      "temp_c": 2.7,
+      "clouds_min": 78,
+      "clouds_max": 98,
+      "clouds_mean": 90.33333333333333,
+      "clouds_low": 97.7,
+      "clouds_mid": 66.7,
+      "clouds_high": 54.0,
+      "precip_mm": 0.4,
+      "wind_kmh": 15.4,
+      "gust_kmh": 36.7,
+      "temp_c": 4.8,
       "models": {
-       "metno_seamless": 95.0,
-       "ecmwf_ifs": 99.0,
+       "metno_seamless": 90.3,
+       "ecmwf_ifs": 99.3,
        "icon_seamless": 100.0
       },
-      "model_spread": 5.0,
+      "model_spread": 9.7,
       "agreement": "bon",
       "moon_alt": -22.92636323222654,
       "moon_up_frac": 0.0,
       "dark": true,
-      "score": null
+      "score": 0.38546666666666674
      },
      "grindavik": {
       "clouds_min": 100,
       "clouds_max": 100,
       "clouds_mean": 100.0,
-      "clouds_low": 45.0,
-      "clouds_mid": 100.0,
-      "clouds_high": 77.7,
-      "precip_mm": 1.0,
-      "wind_kmh": 45.7,
-      "gust_kmh": 75.6,
-      "temp_c": 6.9,
+      "clouds_low": 99.7,
+      "clouds_mid": 98.7,
+      "clouds_high": 100.0,
+      "precip_mm": 0.1,
+      "wind_kmh": 49.0,
+      "gust_kmh": 77.8,
+      "temp_c": 7.4,
       "models": {
        "dmi_seamless": 100.0,
        "ecmwf_ifs": 100.0,
@@ -246,16 +246,16 @@
       "moon_alt": -39.70477756987622,
       "moon_up_frac": 0.0,
       "dark": true,
-      "score": null
+      "score": 0.3468
      }
     }
    },
    {
     "start": "2026-12-06T03:00:00+00:00",
-    "kp": null,
+    "kp": 3.67,
     "gfz": {
      "median": 3.333333,
-     "q25": 3.333333,
+     "q25": 3.0,
      "q75": 3.333333,
      "min": 2.666666,
      "max": 4.0
@@ -263,39 +263,39 @@
     "moon_illum": 7.7,
     "sites": {
      "tromso": {
-      "clouds_min": 99,
-      "clouds_max": 100,
-      "clouds_mean": 99.66666666666667,
-      "clouds_low": 88.0,
-      "clouds_mid": 92.7,
-      "clouds_high": 91.0,
-      "precip_mm": 4.1,
-      "wind_kmh": 12.9,
-      "gust_kmh": 38.9,
-      "temp_c": 1.6,
+      "clouds_min": 83,
+      "clouds_max": 96,
+      "clouds_mean": 90.33333333333333,
+      "clouds_low": 96.0,
+      "clouds_mid": 79.7,
+      "clouds_high": 96.0,
+      "precip_mm": 0.2,
+      "wind_kmh": 19.0,
+      "gust_kmh": 41.4,
+      "temp_c": 4.2,
       "models": {
-       "metno_seamless": 99.7,
-       "ecmwf_ifs": 99.7,
-       "icon_seamless": 95.3
+       "metno_seamless": 90.3,
+       "ecmwf_ifs": 100.0,
+       "icon_seamless": 100.0
       },
-      "model_spread": 4.4,
+      "model_spread": 9.7,
       "agreement": "bon",
       "moon_alt": -9.304483253457816,
       "moon_up_frac": 0.0,
       "dark": true,
-      "score": null
+      "score": 0.38546666666666674
      },
      "grindavik": {
       "clouds_min": 100,
       "clouds_max": 100,
       "clouds_mean": 100.0,
-      "clouds_low": 51.3,
-      "clouds_mid": 99.0,
-      "clouds_high": 97.0,
-      "precip_mm": 1.1,
-      "wind_kmh": 45.0,
-      "gust_kmh": 77.0,
-      "temp_c": 6.7,
+      "clouds_low": 86.0,
+      "clouds_mid": 100.0,
+      "clouds_high": 100.0,
+      "precip_mm": 0.8,
+      "wind_kmh": 48.1,
+      "gust_kmh": 73.1,
+      "temp_c": 7.2,
       "models": {
        "dmi_seamless": 100.0,
        "ecmwf_ifs": 100.0,
@@ -306,19 +306,19 @@
       "moon_alt": -22.563782640136413,
       "moon_up_frac": 0.0,
       "dark": true,
-      "score": null
+      "score": 0.3468
      }
     }
    },
    {
     "start": "2026-12-06T06:00:00+00:00",
-    "kp": null,
+    "kp": 3.0,
     "gfz": {
-     "median": 3.333333,
-     "q25": 3.333333,
+     "median": 3.0,
+     "q25": 3.0,
      "q75": 3.333333,
      "min": 2.666666,
-     "max": 4.0
+     "max": 3.666666
     },
     "moon_illum": 7.0,
     "sites": {
@@ -326,16 +326,16 @@
       "clouds_min": 99,
       "clouds_max": 100,
       "clouds_mean": 99.66666666666667,
-      "clouds_low": 95.3,
-      "clouds_mid": 84.0,
+      "clouds_low": 98.3,
+      "clouds_mid": 86.3,
       "clouds_high": 90.3,
-      "precip_mm": 4.1,
-      "wind_kmh": 13.8,
-      "gust_kmh": 42.8,
-      "temp_c": 1.7,
+      "precip_mm": 3.3,
+      "wind_kmh": 18.9,
+      "gust_kmh": 45.0,
+      "temp_c": 3.5,
       "models": {
        "metno_seamless": 99.7,
-       "ecmwf_ifs": 99.7,
+       "ecmwf_ifs": 100.0,
        "icon_seamless": 100.0
       },
       "model_spread": 0.3,
@@ -343,30 +343,30 @@
       "moon_alt": -1.802633344146697,
       "moon_up_frac": 0.0,
       "dark": true,
-      "score": null
+      "score": 0.32133333333333336
      },
      "grindavik": {
-      "clouds_min": 99,
+      "clouds_min": 100,
       "clouds_max": 100,
-      "clouds_mean": 99.33333333333333,
-      "clouds_low": 70.7,
-      "clouds_mid": 93.3,
-      "clouds_high": 89.0,
-      "precip_mm": 1.1,
-      "wind_kmh": 43.3,
-      "gust_kmh": 74.5,
-      "temp_c": 6.8,
+      "clouds_mean": 100.0,
+      "clouds_low": 86.7,
+      "clouds_mid": 100.0,
+      "clouds_high": 81.3,
+      "precip_mm": 0.6,
+      "wind_kmh": 45.3,
+      "gust_kmh": 72.0,
+      "temp_c": 7.1,
       "models": {
-       "dmi_seamless": 99.3,
-       "ecmwf_ifs": 99.3,
+       "dmi_seamless": 100.0,
+       "ecmwf_ifs": 100.0,
        "icon_seamless": 100.0
       },
-      "model_spread": 0.7,
+      "model_spread": 0.0,
       "agreement": "bon",
       "moon_alt": -5.476100325076315,
       "moon_up_frac": 0.0,
       "dark": true,
-      "score": null
+      "score": 0.32000000000000006
      }
     }
    }
@@ -374,386 +374,15 @@
  },
  "recommendation": {
   "key": "tromso",
-  "score": 0.38813333333333333
+  "score": 0.38546666666666674
  },
  "nights": [
-  {
-   "date": "2026-12-03",
-   "kp_max": 5.0,
-   "site_scores": {
-    "tromso": 0.5619333333333334,
-    "grindavik": 0.6419333333333334
-   },
-   "noaa_slots": 6,
-   "slots": [
-    {
-     "start": "2026-12-03T15:00:00+00:00",
-     "kp": 2.0,
-     "gfz": {
-      "median": 2.333333,
-      "q25": 2.333333,
-      "q75": 2.333333,
-      "min": 1.666666,
-      "max": 4.333333
-     },
-     "moon_illum": 25.5,
-     "sites": {
-      "tromso": {
-       "clouds_min": 74,
-       "clouds_max": 94,
-       "clouds_mean": 84.33333333333333,
-       "clouds_low": 76.7,
-       "clouds_mid": 34.0,
-       "clouds_high": 2.3,
-       "precip_mm": 0.4,
-       "wind_kmh": 23.8,
-       "gust_kmh": 42.1,
-       "temp_c": 1.6,
-       "models": {
-        "metno_seamless": 84.3,
-        "ecmwf_ifs": 92.0,
-        "icon_seamless": 78.3
-       },
-       "model_spread": 13.7,
-       "agreement": "bon",
-       "moon_alt": -26.051938051147122,
-       "moon_up_frac": 0.0,
-       "dark": true,
-       "score": 0.34266666666666673
-      },
-      "grindavik": {
-       "clouds_min": 5,
-       "clouds_max": 100,
-       "clouds_mean": 47.666666666666664,
-       "clouds_low": 46.0,
-       "clouds_mid": 1.7,
-       "clouds_high": 0.0,
-       "precip_mm": 0.0,
-       "wind_kmh": 32.7,
-       "gust_kmh": 54.4,
-       "temp_c": 7.2,
-       "models": {
-        "dmi_seamless": 47.7,
-        "ecmwf_ifs": 60.7,
-        "icon_seamless": 81.3
-       },
-       "model_spread": 33.6,
-       "agreement": "moyen",
-       "moon_alt": -16.144384952470325,
-       "moon_up_frac": 0.0,
-       "dark": false,
-       "score": null
-      }
-     }
-    },
-    {
-     "start": "2026-12-03T18:00:00+00:00",
-     "kp": 1.67,
-     "gfz": {
-      "median": 2.0,
-      "q25": 2.0,
-      "q75": 2.333333,
-      "min": 1.333333,
-      "max": 5.0
-     },
-     "moon_illum": 24.4,
-     "sites": {
-      "tromso": {
-       "clouds_min": 50,
-       "clouds_max": 96,
-       "clouds_mean": 74.33333333333333,
-       "clouds_low": 77.3,
-       "clouds_mid": 11.7,
-       "clouds_high": 0.0,
-       "precip_mm": 0.3,
-       "wind_kmh": 26.2,
-       "gust_kmh": 44.3,
-       "temp_c": 1.9,
-       "models": {
-        "metno_seamless": 74.3,
-        "ecmwf_ifs": 79.7,
-        "icon_seamless": 73.0
-       },
-       "model_spread": 6.7,
-       "agreement": "bon",
-       "moon_alt": -28.97179440245609,
-       "moon_up_frac": 0.0,
-       "dark": true,
-       "score": 0.3694666666666667
-      },
-      "grindavik": {
-       "clouds_min": 4,
-       "clouds_max": 100,
-       "clouds_mean": 62.333333333333336,
-       "clouds_low": 34.7,
-       "clouds_mid": 27.7,
-       "clouds_high": 0.0,
-       "precip_mm": 0.3,
-       "wind_kmh": 36.7,
-       "gust_kmh": 70.2,
-       "temp_c": 6.9,
-       "models": {
-        "dmi_seamless": 62.3,
-        "ecmwf_ifs": 37.0,
-        "icon_seamless": 60.0
-       },
-       "model_spread": 25.3,
-       "agreement": "moyen",
-       "moon_alt": -32.08415451287999,
-       "moon_up_frac": 0.0,
-       "dark": true,
-       "score": 0.41746666666666665
-      }
-     }
-    },
-    {
-     "start": "2026-12-03T21:00:00+00:00",
-     "kp": 3.33,
-     "gfz": {
-      "median": 2.0,
-      "q25": 2.0,
-      "q75": 2.666666,
-      "min": 1.333333,
-      "max": 5.0
-     },
-     "moon_illum": 23.3,
-     "sites": {
-      "tromso": {
-       "clouds_min": 69,
-       "clouds_max": 97,
-       "clouds_mean": 87.0,
-       "clouds_low": 36.7,
-       "clouds_mid": 58.7,
-       "clouds_high": 0.0,
-       "precip_mm": 0.0,
-       "wind_kmh": 29.6,
-       "gust_kmh": 49.0,
-       "temp_c": 2.5,
-       "models": {
-        "metno_seamless": 87.0,
-        "ecmwf_ifs": 72.3,
-        "icon_seamless": 81.3
-       },
-       "model_spread": 14.7,
-       "agreement": "bon",
-       "moon_alt": -20.329547507902493,
-       "moon_up_frac": 0.0,
-       "dark": true,
-       "score": 0.38520000000000004
-      },
-      "grindavik": {
-       "clouds_min": 1,
-       "clouds_max": 100,
-       "clouds_mean": 62.0,
-       "clouds_low": 62.0,
-       "clouds_mid": 0.0,
-       "clouds_high": 0.0,
-       "precip_mm": 0.0,
-       "wind_kmh": 39.8,
-       "gust_kmh": 63.0,
-       "temp_c": 7.0,
-       "models": {
-        "dmi_seamless": 62.0,
-        "ecmwf_ifs": 31.3,
-        "icon_seamless": 60.3
-       },
-       "model_spread": 30.7,
-       "agreement": "moyen",
-       "moon_alt": -34.880871091190095,
-       "moon_up_frac": 0.0,
-       "dark": true,
-       "score": 0.4852
-      }
-     }
-    },
-    {
-     "start": "2026-12-04T00:00:00+00:00",
-     "kp": 4.67,
-     "gfz": {
-      "median": 2.0,
-      "q25": 2.0,
-      "q75": 2.666666,
-      "min": 1.333333,
-      "max": 4.666666
-     },
-     "moon_illum": 22.3,
-     "sites": {
-      "tromso": {
-       "clouds_min": 51,
-       "clouds_max": 100,
-       "clouds_mean": 79.66666666666667,
-       "clouds_low": 73.3,
-       "clouds_mid": 77.3,
-       "clouds_high": 41.7,
-       "precip_mm": 0.0,
-       "wind_kmh": 35.0,
-       "gust_kmh": 58.3,
-       "temp_c": 3.5,
-       "models": {
-        "metno_seamless": 79.7,
-        "ecmwf_ifs": 94.3,
-        "icon_seamless": 94.7
-       },
-       "model_spread": 15.0,
-       "agreement": "bon",
-       "moon_alt": -6.281804807496652,
-       "moon_up_frac": 0.0,
-       "dark": true,
-       "score": 0.5619333333333334
-      },
-      "grindavik": {
-       "clouds_min": 23,
-       "clouds_max": 100,
-       "clouds_mean": 59.666666666666664,
-       "clouds_low": 41.0,
-       "clouds_mid": 18.7,
-       "clouds_high": 0.0,
-       "precip_mm": 1.4,
-       "wind_kmh": 39.1,
-       "gust_kmh": 66.6,
-       "temp_c": 7.1,
-       "models": {
-        "dmi_seamless": 59.7,
-        "ecmwf_ifs": 59.0,
-        "icon_seamless": 82.7
-       },
-       "model_spread": 23.7,
-       "agreement": "moyen",
-       "moon_alt": -22.655696495797276,
-       "moon_up_frac": 0.0,
-       "dark": true,
-       "score": 0.6419333333333334
-      }
-     }
-    },
-    {
-     "start": "2026-12-04T03:00:00+00:00",
-     "kp": 5.0,
-     "gfz": {
-      "median": 2.0,
-      "q25": 2.0,
-      "q75": 3.0,
-      "min": 1.666666,
-      "max": 4.333333
-     },
-     "moon_illum": 21.2,
-     "sites": {
-      "tromso": {
-       "clouds_min": 100,
-       "clouds_max": 100,
-       "clouds_mean": 100.0,
-       "clouds_low": 100.0,
-       "clouds_mid": 100.0,
-       "clouds_high": 95.0,
-       "precip_mm": 2.5,
-       "wind_kmh": 30.6,
-       "gust_kmh": 60.1,
-       "temp_c": 4.3,
-       "models": {
-        "metno_seamless": 100.0,
-        "ecmwf_ifs": 100.0,
-        "icon_seamless": 100.0
-       },
-       "model_spread": 0.0,
-       "agreement": "bon",
-       "moon_alt": 5.284635181602048,
-       "moon_up_frac": 1.0,
-       "dark": true,
-       "score": 0.49758595930365
-      },
-      "grindavik": {
-       "clouds_min": 91,
-       "clouds_max": 100,
-       "clouds_mean": 96.66666666666667,
-       "clouds_low": 66.3,
-       "clouds_mid": 33.0,
-       "clouds_high": 0.0,
-       "precip_mm": 0.2,
-       "wind_kmh": 43.8,
-       "gust_kmh": 78.5,
-       "temp_c": 6.8,
-       "models": {
-        "dmi_seamless": 96.7,
-        "ecmwf_ifs": 55.3,
-        "icon_seamless": 74.3
-       },
-       "model_spread": 41.4,
-       "agreement": "faible",
-       "moon_alt": -4.5053161468322935,
-       "moon_up_frac": 0.3333333333333333,
-       "dark": true,
-       "score": 0.5391953197678834
-      }
-     }
-    },
-    {
-     "start": "2026-12-04T06:00:00+00:00",
-     "kp": 3.67,
-     "gfz": {
-      "median": 2.333333,
-      "q25": 2.333333,
-      "q75": 3.0,
-      "min": 2.0,
-      "max": 4.333333
-     },
-     "moon_illum": 20.2,
-     "sites": {
-      "tromso": {
-       "clouds_min": 100,
-       "clouds_max": 100,
-       "clouds_mean": 100.0,
-       "clouds_low": 100.0,
-       "clouds_mid": 100.0,
-       "clouds_high": 51.7,
-       "precip_mm": 3.7,
-       "wind_kmh": 22.4,
-       "gust_kmh": 39.6,
-       "temp_c": 6.0,
-       "models": {
-        "metno_seamless": 100.0,
-        "ecmwf_ifs": 100.0,
-        "icon_seamless": 100.0
-       },
-       "model_spread": 0.0,
-       "agreement": "bon",
-       "moon_alt": 7.950925882616171,
-       "moon_up_frac": 1.0,
-       "dark": true,
-       "score": 0.3064316875821075
-      },
-      "grindavik": {
-       "clouds_min": 60,
-       "clouds_max": 100,
-       "clouds_mean": 86.33333333333333,
-       "clouds_low": 86.3,
-       "clouds_mid": 0.0,
-       "clouds_high": 0.0,
-       "precip_mm": 0.0,
-       "wind_kmh": 44.8,
-       "gust_kmh": 66.6,
-       "temp_c": 6.8,
-       "models": {
-        "dmi_seamless": 86.3,
-        "ecmwf_ifs": 37.3,
-        "icon_seamless": 89.0
-       },
-       "model_spread": 51.7,
-       "agreement": "faible",
-       "moon_alt": 9.96542016887244,
-       "moon_up_frac": 1.0,
-       "dark": true,
-       "score": 0.36109835424877423
-      }
-     }
-    }
-   ]
-  },
   {
    "date": "2026-12-04",
    "kp_max": 4.67,
    "site_scores": {
-    "tromso": 0.4806,
-    "grindavik": 0.5019333333333333
+    "tromso": 0.47149689779698944,
+    "grindavik": 0.559044828178785
    },
    "noaa_slots": 6,
    "slots": [
@@ -762,9 +391,9 @@
      "kp": 3.0,
      "gfz": {
       "median": 2.666666,
-      "q25": 2.666666,
-      "q75": 3.333333,
-      "min": 2.333333,
+      "q25": 2.0,
+      "q75": 3.0,
+      "min": 1.666666,
       "max": 4.0
      },
      "moon_illum": 17.2,
@@ -774,12 +403,12 @@
        "clouds_max": 100,
        "clouds_mean": 100.0,
        "clouds_low": 100.0,
-       "clouds_mid": 80.3,
-       "clouds_high": 96.7,
-       "precip_mm": 7.0,
-       "wind_kmh": 31.2,
-       "gust_kmh": 55.8,
-       "temp_c": 7.3,
+       "clouds_mid": 100.0,
+       "clouds_high": 99.3,
+       "precip_mm": 4.5,
+       "wind_kmh": 30.0,
+       "gust_kmh": 49.7,
+       "temp_c": 7.5,
        "models": {
         "metno_seamless": 100.0,
         "ecmwf_ifs": 100.0,
@@ -793,22 +422,22 @@
        "score": 0.32000000000000006
       },
       "grindavik": {
-       "clouds_min": 100,
-       "clouds_max": 100,
-       "clouds_mean": 100.0,
-       "clouds_low": 99.0,
-       "clouds_mid": 89.7,
-       "clouds_high": 100.0,
-       "precip_mm": 1.2,
-       "wind_kmh": 23.4,
-       "gust_kmh": 55.1,
-       "temp_c": 4.8,
+       "clouds_min": 95,
+       "clouds_max": 98,
+       "clouds_mean": 96.0,
+       "clouds_low": 15.3,
+       "clouds_mid": 23.7,
+       "clouds_high": 94.3,
+       "precip_mm": 0.2,
+       "wind_kmh": 26.7,
+       "gust_kmh": 55.8,
+       "temp_c": 5.2,
        "models": {
-        "dmi_seamless": 100.0,
-        "ecmwf_ifs": 99.7,
+        "dmi_seamless": 96.0,
+        "ecmwf_ifs": 98.7,
         "icon_seamless": 100.0
        },
-       "model_spread": 0.3,
+       "model_spread": 4.0,
        "agreement": "bon",
        "moon_alt": -16.411404367882803,
        "moon_up_frac": 0.0,
@@ -821,59 +450,59 @@
      "start": "2026-12-04T18:00:00+00:00",
      "kp": 3.33,
      "gfz": {
-      "median": 3.0,
-      "q25": 2.666666,
-      "q75": 3.333333,
-      "min": 2.333333,
+      "median": 2.666666,
+      "q25": 2.0,
+      "q75": 3.0,
+      "min": 1.666666,
       "max": 4.0
      },
      "moon_illum": 16.3,
      "sites": {
       "tromso": {
-       "clouds_min": 98,
+       "clouds_min": 100,
        "clouds_max": 100,
-       "clouds_mean": 99.0,
+       "clouds_mean": 100.0,
        "clouds_low": 100.0,
-       "clouds_mid": 47.0,
-       "clouds_high": 48.0,
-       "precip_mm": 0.8,
-       "wind_kmh": 27.8,
-       "gust_kmh": 47.5,
-       "temp_c": 7.7,
+       "clouds_mid": 100.0,
+       "clouds_high": 71.3,
+       "precip_mm": 0.9,
+       "wind_kmh": 26.4,
+       "gust_kmh": 49.7,
+       "temp_c": 7.8,
        "models": {
-        "metno_seamless": 99.0,
+        "metno_seamless": 100.0,
         "ecmwf_ifs": 100.0,
         "icon_seamless": 100.0
        },
-       "model_spread": 1.0,
+       "model_spread": 0.0,
        "agreement": "bon",
        "moon_alt": -34.96121802149154,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": 0.33720000000000006
+       "score": 0.33320000000000005
       },
       "grindavik": {
-       "clouds_min": 92,
+       "clouds_min": 84,
        "clouds_max": 100,
-       "clouds_mean": 97.33333333333333,
-       "clouds_low": 37.3,
-       "clouds_mid": 56.0,
-       "clouds_high": 86.7,
-       "precip_mm": 0.5,
-       "wind_kmh": 23.0,
-       "gust_kmh": 51.1,
-       "temp_c": 4.2,
+       "clouds_mean": 94.66666666666667,
+       "clouds_low": 23.7,
+       "clouds_mid": 66.3,
+       "clouds_high": 75.7,
+       "precip_mm": 1.7,
+       "wind_kmh": 20.4,
+       "gust_kmh": 54.4,
+       "temp_c": 4.1,
        "models": {
-        "dmi_seamless": 97.3,
-        "ecmwf_ifs": 97.0,
+        "dmi_seamless": 94.7,
+        "ecmwf_ifs": 97.3,
         "icon_seamless": 100.0
        },
-       "model_spread": 3.0,
+       "model_spread": 5.3,
        "agreement": "bon",
        "moon_alt": -34.30366887990524,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": 0.3438666666666667
+       "score": 0.3545333333333333
       }
      }
     },
@@ -881,10 +510,10 @@
      "start": "2026-12-04T21:00:00+00:00",
      "kp": 3.67,
      "gfz": {
-      "median": 3.0,
-      "q25": 2.666666,
+      "median": 2.666666,
+      "q25": 2.333333,
       "q75": 3.333333,
-      "min": 2.333333,
+      "min": 1.666666,
       "max": 4.0
      },
      "moon_illum": 15.4,
@@ -893,19 +522,19 @@
        "clouds_min": 100,
        "clouds_max": 100,
        "clouds_mean": 100.0,
-       "clouds_low": 95.0,
-       "clouds_mid": 85.7,
-       "clouds_high": 93.7,
-       "precip_mm": 0.5,
-       "wind_kmh": 21.8,
-       "gust_kmh": 43.2,
+       "clouds_low": 100.0,
+       "clouds_mid": 89.3,
+       "clouds_high": 94.3,
+       "precip_mm": 2.5,
+       "wind_kmh": 25.2,
+       "gust_kmh": 42.8,
        "temp_c": 7.6,
        "models": {
         "metno_seamless": 100.0,
-        "ecmwf_ifs": 99.7,
-        "icon_seamless": 99.7
+        "ecmwf_ifs": 100.0,
+        "icon_seamless": 100.0
        },
-       "model_spread": 0.3,
+       "model_spread": 0.0,
        "agreement": "bon",
        "moon_alt": -28.512283180759727,
        "moon_up_frac": 0.0,
@@ -913,36 +542,36 @@
        "score": 0.3468
       },
       "grindavik": {
-       "clouds_min": 81,
+       "clouds_min": 0,
        "clouds_max": 100,
-       "clouds_mean": 91.66666666666667,
-       "clouds_low": 61.0,
-       "clouds_mid": 60.3,
-       "clouds_high": 22.7,
-       "precip_mm": 0.5,
-       "wind_kmh": 27.6,
-       "gust_kmh": 54.7,
-       "temp_c": 4.1,
+       "clouds_mean": 66.66666666666667,
+       "clouds_low": 66.7,
+       "clouds_mid": 66.7,
+       "clouds_high": 21.7,
+       "precip_mm": 1.1,
+       "wind_kmh": 28.1,
+       "gust_kmh": 58.3,
+       "temp_c": 3.6,
        "models": {
-        "dmi_seamless": 91.7,
-        "ecmwf_ifs": 67.3,
+        "dmi_seamless": 66.7,
+        "ecmwf_ifs": 69.7,
         "icon_seamless": 96.3
        },
-       "model_spread": 29.0,
+       "model_spread": 29.6,
        "agreement": "moyen",
        "moon_alt": -41.226489075441705,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": 0.3801333333333333
+       "score": 0.48013333333333336
       }
      }
     },
     {
      "start": "2026-12-05T00:00:00+00:00",
-     "kp": 4.67,
+     "kp": 3.67,
      "gfz": {
       "median": 3.0,
-      "q25": 2.666666,
+      "q25": 2.333333,
       "q75": 3.333333,
       "min": 2.333333,
       "max": 3.666666
@@ -955,11 +584,11 @@
        "clouds_mean": 100.0,
        "clouds_low": 100.0,
        "clouds_mid": 100.0,
-       "clouds_high": 93.0,
-       "precip_mm": 2.9,
-       "wind_kmh": 24.3,
-       "gust_kmh": 42.5,
-       "temp_c": 7.3,
+       "clouds_high": 90.0,
+       "precip_mm": 2.1,
+       "wind_kmh": 25.6,
+       "gust_kmh": 45.0,
+       "temp_c": 7.6,
        "models": {
         "metno_seamless": 100.0,
         "ecmwf_ifs": 100.0,
@@ -970,42 +599,42 @@
        "moon_alt": -14.862150124489245,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": 0.4806
+       "score": 0.3468
       },
       "grindavik": {
-       "clouds_min": 84,
+       "clouds_min": 82,
        "clouds_max": 100,
-       "clouds_mean": 94.66666666666667,
-       "clouds_low": 66.7,
-       "clouds_mid": 84.7,
-       "clouds_high": 70.3,
-       "precip_mm": 0.0,
-       "wind_kmh": 25.7,
-       "gust_kmh": 62.6,
-       "temp_c": 3.4,
+       "clouds_mean": 93.33333333333333,
+       "clouds_low": 41.0,
+       "clouds_mid": 57.0,
+       "clouds_high": 63.7,
+       "precip_mm": 1.3,
+       "wind_kmh": 31.0,
+       "gust_kmh": 70.2,
+       "temp_c": 3.5,
        "models": {
-        "dmi_seamless": 94.7,
-        "ecmwf_ifs": 86.0,
-        "icon_seamless": 97.3
+        "dmi_seamless": 93.3,
+        "ecmwf_ifs": 75.7,
+        "icon_seamless": 65.3
        },
-       "model_spread": 11.3,
-       "agreement": "bon",
+       "model_spread": 28.0,
+       "agreement": "moyen",
        "moon_alt": -31.613107101675478,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": 0.5019333333333333
+       "score": 0.3734666666666667
       }
      }
     },
     {
      "start": "2026-12-05T03:00:00+00:00",
-     "kp": 3.33,
+     "kp": 4.67,
      "gfz": {
       "median": 3.0,
       "q25": 2.666666,
       "q75": 3.333333,
       "min": 2.333333,
-      "max": 4.0
+      "max": 3.666666
      },
      "moon_illum": 13.7,
      "sites": {
@@ -1014,74 +643,74 @@
        "clouds_max": 100,
        "clouds_mean": 100.0,
        "clouds_low": 100.0,
-       "clouds_mid": 99.3,
-       "clouds_high": 90.3,
-       "precip_mm": 3.9,
-       "wind_kmh": 29.7,
-       "gust_kmh": 50.4,
-       "temp_c": 7.1,
+       "clouds_mid": 98.3,
+       "clouds_high": 87.0,
+       "precip_mm": 2.5,
+       "wind_kmh": 32.0,
+       "gust_kmh": 54.0,
+       "temp_c": 7.2,
        "models": {
         "metno_seamless": 100.0,
         "ecmwf_ifs": 100.0,
-        "icon_seamless": 100.0
+        "icon_seamless": 99.7
        },
-       "model_spread": 0.0,
+       "model_spread": 0.3,
        "agreement": "bon",
        "moon_alt": -2.1354661145238913,
        "moon_up_frac": 0.3333333333333333,
        "dark": true,
-       "score": 0.3240968977969894
+       "score": 0.47149689779698944
       },
       "grindavik": {
-       "clouds_min": 78,
+       "clouds_min": 77,
        "clouds_max": 100,
-       "clouds_mean": 92.66666666666667,
-       "clouds_low": 31.7,
-       "clouds_mid": 90.7,
-       "clouds_high": 52.3,
-       "precip_mm": 0.5,
-       "wind_kmh": 28.0,
-       "gust_kmh": 65.2,
-       "temp_c": 2.8,
+       "clouds_mean": 91.0,
+       "clouds_low": 12.7,
+       "clouds_mid": 86.0,
+       "clouds_high": 38.3,
+       "precip_mm": 0.8,
+       "wind_kmh": 26.3,
+       "gust_kmh": 68.8,
+       "temp_c": 3.1,
        "models": {
-        "dmi_seamless": 92.7,
-        "ecmwf_ifs": 87.0,
-        "icon_seamless": 90.0
+        "dmi_seamless": 91.0,
+        "ecmwf_ifs": 72.3,
+        "icon_seamless": 83.0
        },
-       "model_spread": 5.7,
+       "model_spread": 18.7,
        "agreement": "bon",
        "moon_alt": -13.759380224497544,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": 0.3625333333333333
+       "score": 0.5166
       }
      }
     },
     {
      "start": "2026-12-05T06:00:00+00:00",
-     "kp": 3.33,
+     "kp": 3.67,
      "gfz": {
-      "median": 3.333333,
+      "median": 3.0,
       "q25": 2.666666,
       "q75": 3.333333,
-      "min": 2.666666,
+      "min": 2.333333,
       "max": 3.666666
      },
      "moon_illum": 12.8,
      "sites": {
       "tromso": {
-       "clouds_min": 100,
+       "clouds_min": 97,
        "clouds_max": 100,
-       "clouds_mean": 100.0,
-       "clouds_low": 100.0,
-       "clouds_mid": 97.0,
-       "clouds_high": 86.7,
-       "precip_mm": 1.9,
-       "wind_kmh": 32.9,
-       "gust_kmh": 52.6,
+       "clouds_mean": 99.0,
+       "clouds_low": 83.7,
+       "clouds_mid": 96.7,
+       "clouds_high": 77.3,
+       "precip_mm": 0.8,
+       "wind_kmh": 34.7,
+       "gust_kmh": 56.2,
        "temp_c": 6.8,
        "models": {
-        "metno_seamless": 100.0,
+        "metno_seamless": 99.0,
         "ecmwf_ifs": 100.0,
         "icon_seamless": 97.3
        },
@@ -1090,30 +719,30 @@
        "moon_alt": 3.046829141092682,
        "moon_up_frac": 1.0,
        "dark": true,
-       "score": 0.30756724226817744
+       "score": 0.32516724226817745
       },
       "grindavik": {
-       "clouds_min": 15,
+       "clouds_min": 0,
        "clouds_max": 100,
-       "clouds_mean": 60.333333333333336,
-       "clouds_low": 52.0,
-       "clouds_mid": 47.7,
+       "clouds_mean": 42.666666666666664,
+       "clouds_low": 34.0,
+       "clouds_mid": 10.0,
        "clouds_high": 0.0,
-       "precip_mm": 0.6,
-       "wind_kmh": 48.6,
-       "gust_kmh": 78.8,
-       "temp_c": 4.3,
+       "precip_mm": 1.0,
+       "wind_kmh": 45.6,
+       "gust_kmh": 71.6,
+       "temp_c": 4.6,
        "models": {
-        "dmi_seamless": 60.3,
-        "ecmwf_ifs": 57.7,
-        "icon_seamless": 78.0
+        "dmi_seamless": 42.7,
+        "ecmwf_ifs": 49.7,
+        "icon_seamless": 78.7
        },
-       "model_spread": 20.3,
+       "model_spread": 36.0,
        "agreement": "moyen",
        "moon_alt": 2.166215626167289,
        "moon_up_frac": 0.6666666666666666,
        "dark": true,
-       "score": 0.47477816151211827
+       "score": 0.559044828178785
       }
      }
     }
@@ -1123,14 +752,14 @@
    "date": "2026-12-05",
    "kp_max": 3.67,
    "site_scores": {
-    "tromso": 0.38813333333333333,
+    "tromso": 0.38546666666666674,
     "grindavik": 0.3468
    },
-   "noaa_slots": 3,
+   "noaa_slots": 6,
    "slots": [
     {
      "start": "2026-12-05T15:00:00+00:00",
-     "kp": 3.33,
+     "kp": 2.67,
      "gfz": {
       "median": 3.333333,
       "q25": 3.0,
@@ -1145,41 +774,41 @@
        "clouds_max": 100,
        "clouds_mean": 100.0,
        "clouds_low": 100.0,
-       "clouds_mid": 98.3,
-       "clouds_high": 43.0,
-       "precip_mm": 1.7,
-       "wind_kmh": 29.6,
-       "gust_kmh": 57.2,
-       "temp_c": 6.4,
+       "clouds_mid": 99.7,
+       "clouds_high": 42.0,
+       "precip_mm": 1.4,
+       "wind_kmh": 27.8,
+       "gust_kmh": 53.6,
+       "temp_c": 6.2,
        "models": {
         "metno_seamless": 100.0,
         "ecmwf_ifs": 100.0,
-        "icon_seamless": 99.0
+        "icon_seamless": 100.0
        },
-       "model_spread": 1.0,
+       "model_spread": 0.0,
        "agreement": "bon",
        "moon_alt": -30.676128090954787,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": 0.33320000000000005
+       "score": 0.3068
       },
       "grindavik": {
        "clouds_min": 100,
        "clouds_max": 100,
        "clouds_mean": 100.0,
-       "clouds_low": 98.0,
-       "clouds_mid": 83.7,
-       "clouds_high": 100.0,
-       "precip_mm": 0.8,
-       "wind_kmh": 40.7,
-       "gust_kmh": 69.5,
-       "temp_c": 7.0,
+       "clouds_low": 74.7,
+       "clouds_mid": 91.0,
+       "clouds_high": 92.7,
+       "precip_mm": 0.2,
+       "wind_kmh": 48.1,
+       "gust_kmh": 81.0,
+       "temp_c": 7.2,
        "models": {
         "dmi_seamless": 100.0,
-        "ecmwf_ifs": 100.0,
+        "ecmwf_ifs": 98.0,
         "icon_seamless": 99.7
        },
-       "model_spread": 0.3,
+       "model_spread": 2.0,
        "agreement": "bon",
        "moon_alt": -15.93335259768444,
        "moon_up_frac": 0.0,
@@ -1192,27 +821,27 @@
      "start": "2026-12-05T18:00:00+00:00",
      "kp": 3.67,
      "gfz": {
-      "median": 3.333333,
+      "median": 3.0,
       "q25": 3.0,
       "q75": 3.333333,
       "min": 2.666666,
-      "max": 3.666666
+      "max": 4.0
      },
      "moon_illum": 9.7,
      "sites": {
       "tromso": {
-       "clouds_min": 93,
+       "clouds_min": 89,
        "clouds_max": 100,
-       "clouds_mean": 97.66666666666667,
-       "clouds_low": 100.0,
-       "clouds_mid": 97.7,
-       "clouds_high": 2.3,
-       "precip_mm": 1.9,
-       "wind_kmh": 17.3,
-       "gust_kmh": 40.3,
-       "temp_c": 5.8,
+       "clouds_mean": 96.33333333333333,
+       "clouds_low": 99.7,
+       "clouds_mid": 92.0,
+       "clouds_high": 0.7,
+       "precip_mm": 2.3,
+       "wind_kmh": 19.9,
+       "gust_kmh": 39.2,
+       "temp_c": 5.5,
        "models": {
-        "metno_seamless": 97.7,
+        "metno_seamless": 96.3,
         "ecmwf_ifs": 100.0,
         "icon_seamless": 94.3
        },
@@ -1221,25 +850,25 @@
        "moon_alt": -39.5030240270778,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": 0.35613333333333336
+       "score": 0.3614666666666667
       },
       "grindavik": {
        "clouds_min": 100,
        "clouds_max": 100,
        "clouds_mean": 100.0,
-       "clouds_low": 65.0,
-       "clouds_mid": 97.7,
-       "clouds_high": 100.0,
-       "precip_mm": 0.0,
-       "wind_kmh": 48.8,
-       "gust_kmh": 74.2,
-       "temp_c": 7.5,
+       "clouds_low": 56.0,
+       "clouds_mid": 99.7,
+       "clouds_high": 78.0,
+       "precip_mm": 0.8,
+       "wind_kmh": 47.4,
+       "gust_kmh": 79.9,
+       "temp_c": 7.0,
        "models": {
         "dmi_seamless": 100.0,
-        "ecmwf_ifs": 100.0,
+        "ecmwf_ifs": 97.3,
         "icon_seamless": 100.0
        },
-       "model_spread": 0.0,
+       "model_spread": 2.7,
        "agreement": "bon",
        "moon_alt": -34.877455996605086,
        "moon_up_frac": 0.0,
@@ -1253,7 +882,7 @@
      "kp": 3.67,
      "gfz": {
       "median": 3.333333,
-      "q25": 3.333333,
+      "q25": 3.0,
       "q75": 3.333333,
       "min": 2.666666,
       "max": 4.0
@@ -1261,45 +890,45 @@
      "moon_illum": 9.0,
      "sites": {
       "tromso": {
-       "clouds_min": 82,
-       "clouds_max": 96,
-       "clouds_mean": 89.66666666666667,
-       "clouds_low": 98.3,
-       "clouds_mid": 55.7,
-       "clouds_high": 0.0,
-       "precip_mm": 2.5,
-       "wind_kmh": 17.7,
-       "gust_kmh": 41.5,
+       "clouds_min": 84,
+       "clouds_max": 97,
+       "clouds_mean": 91.0,
+       "clouds_low": 89.7,
+       "clouds_mid": 64.3,
+       "clouds_high": 3.0,
+       "precip_mm": 0.3,
+       "wind_kmh": 18.5,
+       "gust_kmh": 41.0,
        "temp_c": 5.3,
        "models": {
-        "metno_seamless": 89.7,
-        "ecmwf_ifs": 99.3,
-        "icon_seamless": 98.3
+        "metno_seamless": 91.0,
+        "ecmwf_ifs": 96.3,
+        "icon_seamless": 97.0
        },
-       "model_spread": 9.6,
+       "model_spread": 6.0,
        "agreement": "bon",
        "moon_alt": -35.78933747722056,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": 0.38813333333333333
+       "score": 0.38280000000000003
       },
       "grindavik": {
        "clouds_min": 100,
        "clouds_max": 100,
        "clouds_mean": 100.0,
-       "clouds_low": 84.3,
-       "clouds_mid": 100.0,
-       "clouds_high": 99.3,
-       "precip_mm": 0.6,
-       "wind_kmh": 46.5,
-       "gust_kmh": 74.2,
-       "temp_c": 7.1,
+       "clouds_low": 99.7,
+       "clouds_mid": 90.3,
+       "clouds_high": 74.0,
+       "precip_mm": 0.4,
+       "wind_kmh": 45.7,
+       "gust_kmh": 72.0,
+       "temp_c": 7.5,
        "models": {
         "dmi_seamless": 100.0,
-        "ecmwf_ifs": 100.0,
+        "ecmwf_ifs": 99.3,
         "icon_seamless": 100.0
        },
-       "model_spread": 0.0,
+       "model_spread": 0.7,
        "agreement": "bon",
        "moon_alt": -45.84347155812771,
        "moon_up_frac": 0.0,
@@ -1310,10 +939,10 @@
     },
     {
      "start": "2026-12-06T00:00:00+00:00",
-     "kp": null,
+     "kp": 3.67,
      "gfz": {
       "median": 3.333333,
-      "q25": 3.333333,
+      "q25": 3.0,
       "q75": 3.333333,
       "min": 2.666666,
       "max": 4.0
@@ -1321,39 +950,39 @@
      "moon_illum": 8.3,
      "sites": {
       "tromso": {
-       "clouds_min": 92,
-       "clouds_max": 100,
-       "clouds_mean": 95.0,
-       "clouds_low": 94.3,
-       "clouds_mid": 63.7,
-       "clouds_high": 41.3,
-       "precip_mm": 2.1,
-       "wind_kmh": 11.7,
-       "gust_kmh": 35.9,
-       "temp_c": 2.7,
+       "clouds_min": 78,
+       "clouds_max": 98,
+       "clouds_mean": 90.33333333333333,
+       "clouds_low": 97.7,
+       "clouds_mid": 66.7,
+       "clouds_high": 54.0,
+       "precip_mm": 0.4,
+       "wind_kmh": 15.4,
+       "gust_kmh": 36.7,
+       "temp_c": 4.8,
        "models": {
-        "metno_seamless": 95.0,
-        "ecmwf_ifs": 99.0,
+        "metno_seamless": 90.3,
+        "ecmwf_ifs": 99.3,
         "icon_seamless": 100.0
        },
-       "model_spread": 5.0,
+       "model_spread": 9.7,
        "agreement": "bon",
        "moon_alt": -22.92636323222654,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": null
+       "score": 0.38546666666666674
       },
       "grindavik": {
        "clouds_min": 100,
        "clouds_max": 100,
        "clouds_mean": 100.0,
-       "clouds_low": 45.0,
-       "clouds_mid": 100.0,
-       "clouds_high": 77.7,
-       "precip_mm": 1.0,
-       "wind_kmh": 45.7,
-       "gust_kmh": 75.6,
-       "temp_c": 6.9,
+       "clouds_low": 99.7,
+       "clouds_mid": 98.7,
+       "clouds_high": 100.0,
+       "precip_mm": 0.1,
+       "wind_kmh": 49.0,
+       "gust_kmh": 77.8,
+       "temp_c": 7.4,
        "models": {
         "dmi_seamless": 100.0,
         "ecmwf_ifs": 100.0,
@@ -1364,16 +993,16 @@
        "moon_alt": -39.70477756987622,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": null
+       "score": 0.3468
       }
      }
     },
     {
      "start": "2026-12-06T03:00:00+00:00",
-     "kp": null,
+     "kp": 3.67,
      "gfz": {
       "median": 3.333333,
-      "q25": 3.333333,
+      "q25": 3.0,
       "q75": 3.333333,
       "min": 2.666666,
       "max": 4.0
@@ -1381,39 +1010,39 @@
      "moon_illum": 7.7,
      "sites": {
       "tromso": {
-       "clouds_min": 99,
-       "clouds_max": 100,
-       "clouds_mean": 99.66666666666667,
-       "clouds_low": 88.0,
-       "clouds_mid": 92.7,
-       "clouds_high": 91.0,
-       "precip_mm": 4.1,
-       "wind_kmh": 12.9,
-       "gust_kmh": 38.9,
-       "temp_c": 1.6,
+       "clouds_min": 83,
+       "clouds_max": 96,
+       "clouds_mean": 90.33333333333333,
+       "clouds_low": 96.0,
+       "clouds_mid": 79.7,
+       "clouds_high": 96.0,
+       "precip_mm": 0.2,
+       "wind_kmh": 19.0,
+       "gust_kmh": 41.4,
+       "temp_c": 4.2,
        "models": {
-        "metno_seamless": 99.7,
-        "ecmwf_ifs": 99.7,
-        "icon_seamless": 95.3
+        "metno_seamless": 90.3,
+        "ecmwf_ifs": 100.0,
+        "icon_seamless": 100.0
        },
-       "model_spread": 4.4,
+       "model_spread": 9.7,
        "agreement": "bon",
        "moon_alt": -9.304483253457816,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": null
+       "score": 0.38546666666666674
       },
       "grindavik": {
        "clouds_min": 100,
        "clouds_max": 100,
        "clouds_mean": 100.0,
-       "clouds_low": 51.3,
-       "clouds_mid": 99.0,
-       "clouds_high": 97.0,
-       "precip_mm": 1.1,
-       "wind_kmh": 45.0,
-       "gust_kmh": 77.0,
-       "temp_c": 6.7,
+       "clouds_low": 86.0,
+       "clouds_mid": 100.0,
+       "clouds_high": 100.0,
+       "precip_mm": 0.8,
+       "wind_kmh": 48.1,
+       "gust_kmh": 73.1,
+       "temp_c": 7.2,
        "models": {
         "dmi_seamless": 100.0,
         "ecmwf_ifs": 100.0,
@@ -1424,19 +1053,19 @@
        "moon_alt": -22.563782640136413,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": null
+       "score": 0.3468
       }
      }
     },
     {
      "start": "2026-12-06T06:00:00+00:00",
-     "kp": null,
+     "kp": 3.0,
      "gfz": {
-      "median": 3.333333,
-      "q25": 3.333333,
+      "median": 3.0,
+      "q25": 3.0,
       "q75": 3.333333,
       "min": 2.666666,
-      "max": 4.0
+      "max": 3.666666
      },
      "moon_illum": 7.0,
      "sites": {
@@ -1444,16 +1073,16 @@
        "clouds_min": 99,
        "clouds_max": 100,
        "clouds_mean": 99.66666666666667,
-       "clouds_low": 95.3,
-       "clouds_mid": 84.0,
+       "clouds_low": 98.3,
+       "clouds_mid": 86.3,
        "clouds_high": 90.3,
-       "precip_mm": 4.1,
-       "wind_kmh": 13.8,
-       "gust_kmh": 42.8,
-       "temp_c": 1.7,
+       "precip_mm": 3.3,
+       "wind_kmh": 18.9,
+       "gust_kmh": 45.0,
+       "temp_c": 3.5,
        "models": {
         "metno_seamless": 99.7,
-        "ecmwf_ifs": 99.7,
+        "ecmwf_ifs": 100.0,
         "icon_seamless": 100.0
        },
        "model_spread": 0.3,
@@ -1461,27 +1090,392 @@
        "moon_alt": -1.802633344146697,
        "moon_up_frac": 0.0,
        "dark": true,
-       "score": null
+       "score": 0.32133333333333336
       },
       "grindavik": {
+       "clouds_min": 100,
+       "clouds_max": 100,
+       "clouds_mean": 100.0,
+       "clouds_low": 86.7,
+       "clouds_mid": 100.0,
+       "clouds_high": 81.3,
+       "precip_mm": 0.6,
+       "wind_kmh": 45.3,
+       "gust_kmh": 72.0,
+       "temp_c": 7.1,
+       "models": {
+        "dmi_seamless": 100.0,
+        "ecmwf_ifs": 100.0,
+        "icon_seamless": 100.0
+       },
+       "model_spread": 0.0,
+       "agreement": "bon",
+       "moon_alt": -5.476100325076315,
+       "moon_up_frac": 0.0,
+       "dark": true,
+       "score": 0.32000000000000006
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "kp_max": 3.0,
+   "site_scores": {
+    "tromso": 0.32680000000000003,
+    "grindavik": 0.7186666666666668
+   },
+   "noaa_slots": 3,
+   "slots": [
+    {
+     "start": "2026-12-06T15:00:00+00:00",
+     "kp": 2.0,
+     "gfz": {
+      "median": 3.0,
+      "q25": 3.0,
+      "q75": 3.333333,
+      "min": 2.666666,
+      "max": 3.333333
+     },
+     "moon_illum": 5.3,
+     "sites": {
+      "tromso": {
+       "clouds_min": 92,
+       "clouds_max": 96,
+       "clouds_mean": 93.66666666666667,
+       "clouds_low": 83.7,
+       "clouds_mid": 55.3,
+       "clouds_high": 1.3,
+       "precip_mm": 6.0,
+       "wind_kmh": 14.9,
+       "gust_kmh": 48.2,
+       "temp_c": 0.9,
+       "models": {
+        "metno_seamless": 93.7,
+        "ecmwf_ifs": 93.7,
+        "icon_seamless": 92.3
+       },
+       "model_spread": 1.4,
+       "agreement": "bon",
+       "moon_alt": -30.87933304895184,
+       "moon_up_frac": 0.0,
+       "dark": true,
+       "score": 0.30533333333333335
+      },
+      "grindavik": {
+       "clouds_min": 30,
+       "clouds_max": 44,
+       "clouds_mean": 36.0,
+       "clouds_low": 36.0,
+       "clouds_mid": 0.0,
+       "clouds_high": 0.0,
+       "precip_mm": 0.0,
+       "wind_kmh": 14.5,
+       "gust_kmh": 33.5,
+       "temp_c": 4.3,
+       "models": {
+        "dmi_seamless": 36.0,
+        "ecmwf_ifs": 36.0,
+        "icon_seamless": 92.7
+       },
+       "model_spread": 56.7,
+       "agreement": "faible",
+       "moon_alt": -14.732139181185346,
+       "moon_up_frac": 0.0,
+       "dark": false,
+       "score": null
+      }
+     }
+    },
+    {
+     "start": "2026-12-06T18:00:00+00:00",
+     "kp": 2.67,
+     "gfz": {
+      "median": 3.0,
+      "q25": 3.0,
+      "q75": 3.333333,
+      "min": 2.666666,
+      "max": 3.666666
+     },
+     "moon_illum": 4.8,
+     "sites": {
+      "tromso": {
+       "clouds_min": 92,
+       "clouds_max": 98,
+       "clouds_mean": 95.0,
+       "clouds_low": 79.7,
+       "clouds_mid": 65.7,
+       "clouds_high": 23.0,
+       "precip_mm": 4.2,
+       "wind_kmh": 14.4,
+       "gust_kmh": 45.4,
+       "temp_c": 0.4,
+       "models": {
+        "metno_seamless": 95.0,
+        "ecmwf_ifs": 95.0,
+        "icon_seamless": 95.7
+       },
+       "model_spread": 0.7,
+       "agreement": "bon",
+       "moon_alt": -42.237572223562445,
+       "moon_up_frac": 0.0,
+       "dark": true,
+       "score": 0.32680000000000003
+      },
+      "grindavik": {
+       "clouds_min": 5,
+       "clouds_max": 20,
+       "clouds_mean": 10.666666666666666,
+       "clouds_low": 10.7,
+       "clouds_mid": 0.0,
+       "clouds_high": 0.0,
+       "precip_mm": 0.0,
+       "wind_kmh": 6.3,
+       "gust_kmh": 18.4,
+       "temp_c": 2.4,
+       "models": {
+        "dmi_seamless": 10.7,
+        "ecmwf_ifs": 10.7,
+        "icon_seamless": 92.3
+       },
+       "model_spread": 81.6,
+       "agreement": "faible",
+       "moon_alt": -33.79629510760001,
+       "moon_up_frac": 0.0,
+       "dark": true,
+       "score": 0.6641333333333334
+      }
+     }
+    },
+    {
+     "start": "2026-12-06T21:00:00+00:00",
+     "kp": 3.0,
+     "gfz": {
+      "median": 3.0,
+      "q25": 3.0,
+      "q75": 3.333333,
+      "min": 2.666666,
+      "max": 3.666666
+     },
+     "moon_illum": 4.3,
+     "sites": {
+      "tromso": {
        "clouds_min": 99,
        "clouds_max": 100,
-       "clouds_mean": 99.33333333333333,
-       "clouds_low": 70.7,
-       "clouds_mid": 93.3,
-       "clouds_high": 89.0,
-       "precip_mm": 1.1,
-       "wind_kmh": 43.3,
-       "gust_kmh": 74.5,
-       "temp_c": 6.8,
+       "clouds_mean": 99.66666666666667,
+       "clouds_low": 99.3,
+       "clouds_mid": 85.3,
+       "clouds_high": 9.0,
+       "precip_mm": 0.7,
+       "wind_kmh": 17.1,
+       "gust_kmh": 51.1,
+       "temp_c": 1.6,
        "models": {
-        "dmi_seamless": 99.3,
+        "metno_seamless": 99.7,
+        "ecmwf_ifs": 99.7,
+        "icon_seamless": 100.0
+       },
+       "model_spread": 0.3,
+       "agreement": "bon",
+       "moon_alt": -41.808615853118134,
+       "moon_up_frac": 0.0,
+       "dark": true,
+       "score": 0.32133333333333336
+      },
+      "grindavik": {
+       "clouds_min": 0,
+       "clouds_max": 1,
+       "clouds_mean": 0.3333333333333333,
+       "clouds_low": 0.0,
+       "clouds_mid": 0.0,
+       "clouds_high": 0.3,
+       "precip_mm": 0.0,
+       "wind_kmh": 3.2,
+       "gust_kmh": 6.5,
+       "temp_c": 0.9,
+       "models": {
+        "dmi_seamless": 0.3,
+        "ecmwf_ifs": 0.3,
+        "icon_seamless": 81.7
+       },
+       "model_spread": 81.4,
+       "agreement": "faible",
+       "moon_alt": -48.24325852301169,
+       "moon_up_frac": 0.0,
+       "dark": true,
+       "score": 0.7186666666666668
+      }
+     }
+    },
+    {
+     "start": "2026-12-07T00:00:00+00:00",
+     "kp": null,
+     "gfz": {
+      "median": 3.0,
+      "q25": 2.666666,
+      "q75": 3.333333,
+      "min": 2.333333,
+      "max": 3.666666
+     },
+     "moon_illum": 3.8,
+     "sites": {
+      "tromso": {
+       "clouds_min": 98,
+       "clouds_max": 100,
+       "clouds_mean": 99.33333333333333,
+       "clouds_low": 93.3,
+       "clouds_mid": 87.7,
+       "clouds_high": 40.3,
+       "precip_mm": 2.6,
+       "wind_kmh": 15.0,
+       "gust_kmh": 49.3,
+       "temp_c": 1.7,
+       "models": {
+        "metno_seamless": 99.3,
         "ecmwf_ifs": 99.3,
         "icon_seamless": 100.0
        },
        "model_spread": 0.7,
        "agreement": "bon",
-       "moon_alt": -5.476100325076315,
+       "moon_alt": -30.266733382293392,
+       "moon_up_frac": 0.0,
+       "dark": true,
+       "score": null
+      },
+      "grindavik": {
+       "clouds_min": 0,
+       "clouds_max": 0,
+       "clouds_mean": 0.0,
+       "clouds_low": 0.0,
+       "clouds_mid": 0.0,
+       "clouds_high": 0.0,
+       "precip_mm": 0.0,
+       "wind_kmh": 5.5,
+       "gust_kmh": 8.6,
+       "temp_c": 0.1,
+       "models": {
+        "dmi_seamless": 0.0,
+        "ecmwf_ifs": 0.0,
+        "icon_seamless": 62.7
+       },
+       "model_spread": 62.7,
+       "agreement": "faible",
+       "moon_alt": -46.54298879706916,
+       "moon_up_frac": 0.0,
+       "dark": true,
+       "score": null
+      }
+     }
+    },
+    {
+     "start": "2026-12-07T03:00:00+00:00",
+     "kp": null,
+     "gfz": {
+      "median": 3.0,
+      "q25": 2.333333,
+      "q75": 3.333333,
+      "min": 2.333333,
+      "max": 3.666666
+     },
+     "moon_illum": 3.4,
+     "sites": {
+      "tromso": {
+       "clouds_min": 100,
+       "clouds_max": 100,
+       "clouds_mean": 100.0,
+       "clouds_low": 99.3,
+       "clouds_mid": 77.0,
+       "clouds_high": 9.7,
+       "precip_mm": 3.5,
+       "wind_kmh": 17.2,
+       "gust_kmh": 54.4,
+       "temp_c": 1.5,
+       "models": {
+        "metno_seamless": 100.0,
+        "ecmwf_ifs": 100.0,
+        "icon_seamless": 95.0
+       },
+       "model_spread": 5.0,
+       "agreement": "bon",
+       "moon_alt": -16.042343633817627,
+       "moon_up_frac": 0.0,
+       "dark": true,
+       "score": null
+      },
+      "grindavik": {
+       "clouds_min": 0,
+       "clouds_max": 0,
+       "clouds_mean": 0.0,
+       "clouds_low": 0.0,
+       "clouds_mid": 0.0,
+       "clouds_high": 0.0,
+       "precip_mm": 0.0,
+       "wind_kmh": 5.8,
+       "gust_kmh": 9.4,
+       "temp_c": -0.1,
+       "models": {
+        "dmi_seamless": 0.0,
+        "ecmwf_ifs": 0.0,
+        "icon_seamless": 88.0
+       },
+       "model_spread": 88.0,
+       "agreement": "faible",
+       "moon_alt": -30.740762171070617,
+       "moon_up_frac": 0.0,
+       "dark": true,
+       "score": null
+      }
+     }
+    },
+    {
+     "start": "2026-12-07T06:00:00+00:00",
+     "kp": null,
+     "gfz": null,
+     "moon_illum": 2.9,
+     "sites": {
+      "tromso": {
+       "clouds_min": 97,
+       "clouds_max": 100,
+       "clouds_mean": 98.33333333333333,
+       "clouds_low": 70.0,
+       "clouds_mid": 95.7,
+       "clouds_high": 31.7,
+       "precip_mm": 3.0,
+       "wind_kmh": 5.8,
+       "gust_kmh": 49.3,
+       "temp_c": 0.8,
+       "models": {
+        "metno_seamless": 98.3,
+        "ecmwf_ifs": 98.3,
+        "icon_seamless": 100.0
+       },
+       "model_spread": 1.7,
+       "agreement": "bon",
+       "moon_alt": -6.422948105374027,
+       "moon_up_frac": 0.0,
+       "dark": true,
+       "score": null
+      },
+      "grindavik": {
+       "clouds_min": 1,
+       "clouds_max": 63,
+       "clouds_mean": 36.666666666666664,
+       "clouds_low": 8.7,
+       "clouds_mid": 0.0,
+       "clouds_high": 31.3,
+       "precip_mm": 0.0,
+       "wind_kmh": 7.1,
+       "gust_kmh": 13.0,
+       "temp_c": -0.9,
+       "models": {
+        "dmi_seamless": 36.7,
+        "ecmwf_ifs": 36.7,
+        "icon_seamless": 100.0
+       },
+       "model_spread": 63.3,
+       "agreement": "faible",
+       "moon_alt": -12.790134546364069,
        "moon_up_frac": 0.0,
        "dark": true,
        "score": null
@@ -1514,8 +1508,8 @@
  "model_errors": [],
  "discussion": {
   "file": "sources/discussion.txt",
-  "issued": "2026-12-03T12:30:00+00:00",
-  "fetched_utc": "2026-12-03T15:55:51.338624+00:00"
+  "issued": "2026-12-04T00:30:00+00:00",
+  "fetched_utc": "2026-12-04T04:10:55.783870+00:00"
  },
  "agreement_thresholds": {
   "bon": "écart ≤ 20 pts",

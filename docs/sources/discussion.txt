@@ -1,40 +1,38 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 03 1230 UTC
+:Issued: 2026 Dec 04 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity reached moderate levels, with two M-class flares from the
-recently numbered active Region 4588 (S11E78, Hsx/alpha): an M1.1 at
-02/1508 UTC and an M1.0 at 03/0520 UTC. This region rotated on during
-the reported period and further imagery is necessary to refine its
-classification. Region 4583 (N06W43, Dac/beta-gamma-delta) became more
-complex magnetically, and continued developing intermediary spots and
-more mature penumbras. It was responsible for most of the C-class flares
-of the period, including a C8.9/Sf at 03/0925 UTC. The remained regions
-were stable or decayed to plage, resulting in a total of 5 numbered
-active regions on the visible disk.
+Solar activity reached moderate levels. Region 4588 (S11E72, Hax/alpha)
+produced an M1.0 (R1-Minor) at 03/0520 UTC, the largest of the period,
+as the region rotated into view from the SE limb. Region 4583 (N05W50,
+Dai/beta) produced most of the C-class flare activity observed this
+period, including a C8.9/Sf at 03/0925 UTC, and was largely unchanged
+from the pervious reporting period. The remaining regions were stable or
+in decay.
 
 No Earth-directed CMEs were observed in the available coronagraph
 imagery.
 
 .Forecast...
-Solar activity is expected to remain at low levels, with a chance for
-moderate (R1-R2/Minor-Moderate) activity, on 03-05 Dec.
+Solar activity is expected to be at low levels, with a chance for
+M-class flare (R1-R2/Minor-Moderate) activity, on 04-06 Dec.
 
 Energetic Particle
 
 .24 hr Summary...
 The greater than 2 MeV electron flux reached high levels with a peak
-flux of 2,425 pfu at 02/1305 UTC. The greater than 10 MeV proton flux
+flux of 2,990 pfu at 03/1405 UTC. The greater than 10 MeV proton flux
 remained at background levels.
 
 .Forecast...
-The greater than 2 MeV electron flux is expected to continue reaching
-high levels through 03 Dec, then decreasing to normal-moderate levels on
-04-05 Dec. The proton flux is expected to remain at background levels on
-03-05 Dec.
+The greater than 2 MeV electron flux is expected to decrease to normal
+to moderate levels on 04-05 Dec following elevated geomagnetic field
+activity, before increasing to high levels on 06 Dec. The greater than
+10 MeV proton flux is expected to remain at background levels through 06
+Dec.
 
 Solar Wind
 
@@ -46,19 +44,15 @@ speeds reached 480 km/s levels and decreased to 380 km/s by the end of
 the period. Phi angle remained predominantly negative (towards the Sun).
 
 .Forecast...
-The solar wind environment is expected to continue slightly disturbed
-through 03 Dec. Enhanced solar wind parameters are anticipated on 04-05
-Dec due to the impact of a negative coronal hole high speed stream (-CH
-HSS).
+The solar wind environment is expected to be enhanced over 04-06 Dec due
+to the anticipated influence of a recurrent negative polarity CH HSS.
 
 Geospace
 
 .24 hr Summary...
-The geomagnetic activity was at quiet levels during the reporting
-period.
+The geomagnetic activity was quiet.
 
 .Forecast...
-The geomagnetic activity is expected to be at quiet to unsettled levels
-through 03 Dec. Unsettled to active periods are expected on 04-05 Dec,
-with possible isolated periods of G1 (Minor) storm levels due to the
-arrival of a -CH HSS.
+Periods of G1 (Minor) geomagnetic storming are likely on 04-05 Dec, with
+periods of active conditions likely on 06 Dec, due to negative polarity
+CH HSS influences.
