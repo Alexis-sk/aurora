@@ -1,16 +1,58 @@
 {
-  "generated_utc": "2026-12-05T04:11:51+00:00",
-  "status": "ras",
+  "generated_utc": "2026-12-05T13:12:33+00:00",
+  "status": "analyse",
   "test": false,
   "saturday": "2026-12-05",
-  "kp_max": 3.67,
+  "kp_max": 4.67,
   "recommendation": {
     "site": "Tromsø",
-    "score": 0.40280000000000005
+    "score": 0.4806
   },
-  "data_generated_utc": "2026-12-05T04:11:00.047045+00:00",
-  "title": "RAS aurores : Kp max nuit de samedi = 3,67, pas d'envoi.",
-  "summary": "Pour la nuit du samedi 05/12 au dimanche 06/12, qui arrive ce soir, le NOAA prévoit un Kp maximal de 3,67, sous le seuil de 4 : pas d'analyse détaillée.",
-  "sections": [],
-  "sources": []
+  "data_generated_utc": "2026-12-05T13:10:54.203888+00:00",
+  "title": "KP max > 4 — nuit du sam. 05/12 : Kp 4,67 selon le NOAA — recommandation : Tromsø (48 %)",
+  "summary": "Pour la nuit du 05/12 au 06/12, qui commence ce soir, le NOAA prévoit un Kp maximal de 4,67, atteint dès le début de soirée entre 15h et 18h UTC.\nLes prévisionnistes du NOAA attribuent cette activité au flux de vent solaire rapide d'un trou coronal de polarité négative et jugent des périodes d'orage G1 probables le 05/12, puis une activité plus modérée le 06/12.\nTromsø est recommandé (48 %, contre 35 % pour Grindavík), avec une fenêtre entre 00h et 06h UTC (01h à 07h heure locale), mais le ciel y restera très couvert par des nuages bas, avec seulement de rares trouées possibles.\nLa confiance est faible : le pic d'activité tombe sous un ciel entièrement bouché et la deuxième partie de nuit, un peu moins nuageuse, ne bénéficie plus que d'un Kp de 3,67.",
+  "sections": [
+    {
+      "title": "Activité solaire",
+      "text": "Remarque sur le run : le workflow lancé à 13h10 UTC a bien produit des données fraîches (générées à 13h10 UTC, bulletin du NOAA de 12h30 UTC), mais l'étape de déploiement de la page GitHub Pages a échoué. La page principale peut donc encore afficher les données du run de 04h UTC.\n\nLa discussion des prévisionnistes du NOAA a été émise le 5 décembre 2026 à 12h30 UTC et copiée pendant ce run.\n\nCe que dit le NOAA :\n- Le vent solaire reste sous l'influence d'un flux rapide issu d'un trou coronal de polarité négative. Sa vitesse est redescendue d'environ 594 à 475 km/s en 24 heures, avec un champ magnétique total qui a culminé à 12 nT et une composante Bz descendue jusqu'à -7 nT.\n- Le NOAA prévoit des périodes d'orage géomagnétique G1 (mineur) probables le 05/12, des conditions actives le 06/12, puis un retour au calme le 07/12, à mesure que l'influence du trou coronal s'estompe.\n- Aucune CME dirigée vers la Terre n'a été identifiée. L'activité solaire est faible, avec des éruptions de classe C et une légère chance d'éruption de classe M, sans conséquence attendue pour samedi soir.\n- Dans sa prévision, le Kp culmine à 4,67 entre 15h et 18h UTC, retombe à 2,33 vers 21h UTC, puis remonte à 3,67 entre 00h et 06h UTC.\n\nMon interprétation : il s'agit d'un épisode modeste et déclinant, porté uniquement par le trou coronal, sans CME pour le renforcer. Le pic de 4,67 dépend de la composante Bz et peut fort bien ne pas se produire. L'ensemble de prévision de la GFZ, également présent dans les données, reste plus prudent, avec une médiane de 3,33 au moment du pic. À la latitude de Tromsø, un Kp de 3 à 4 suffit néanmoins à voir des aurores par ciel dégagé."
+    },
+    {
+      "title": "Météo Grindavík",
+      "text": "Le ciel est entièrement couvert (100 %) sur toute la nuit selon le modèle de référence, et les trois modèles concordent parfaitement. Les nuages bas, moyens et hauts sont tous présents. Le vent est fort, entre 40 et 51 km/h, avec des rafales jusqu'à 81 km/h, et de la pluie est attendue en soirée (jusqu'à 3,5 mm entre 21h et 00h UTC). La nuit noire ne commence qu'après 18h UTC, donc le pic de Kp tombe de toute façon avant la nuit.\n\nConclusion : aucune fenêtre exploitable à Grindavík cette nuit."
+    },
+    {
+      "title": "Météo Tromsø",
+      "text": "Entre 15h et 21h UTC, au moment du pic de Kp, le ciel est entièrement couvert (100 %) par des nuages bas, avec de la pluie et des rafales autour de 50 km/h. Les trois modèles sont d'accord.\n\nLa couverture nuageuse diminue un peu en seconde partie de nuit selon le modèle de référence : 96 % entre 21h et 00h UTC, puis 88 % entre 00h et 06h UTC et 80 % entre 06h et 09h UTC. Les nuages bas restent toutefois presque complets (autour de 98 % jusqu'à 06h UTC), et les deux autres modèles donnent un ciel couvert à 98–100 %. Les modèles divergent donc sur l'existence de trouées, ce qui laisse au mieux des éclaircies brèves et locales.\n\nLe vent faiblit à 14–21 km/h après minuit et la température reste douce, autour de 5 °C. Entre 06h et 09h UTC, la pluie reprend (4,2 mm). La meilleure fenêtre, relative, se situe donc entre 00h et 06h UTC (01h à 07h heure locale)."
+    },
+    {
+      "title": "Lune",
+      "text": "La Lune est un fin croissant, éclairé à environ 10 % en début de nuit et 7 % au matin, et elle reste sous l'horizon pendant toute la nuit sur les deux sites. Elle ne gênera pas l'observation."
+    },
+    {
+      "title": "Décision",
+      "text": "Le score de la page recommande Tromsø (48 %), devant Grindavík (35 %). La nuit est complète, avec les six créneaux de prévision du NOAA disponibles.\n\nLe score de Tromsø vient surtout du pic de Kp en début de soirée, mais ce créneau est entièrement bouché. Concrètement, la meilleure chance est à Tromsø entre 00h et 06h UTC (01h à 07h heure locale), avec un Kp prévu de 3,67, à condition qu'une trouée se forme dans les nuages bas. Grindavík est à écarter : ciel totalement couvert, vent fort et pluie.\n\nConfiance : faible.\n\nCe qui pourrait faire changer d'avis :\n- une réelle ouverture du ciel sur Tromsø dans les prévisions du run de demain matin, notamment si les modèles ECMWF et ICON rejoignent le modèle de référence ;\n- une composante Bz durablement orientée vers le sud en soirée, qui maintiendrait une activité élevée après le pic ;\n- à l'inverse, une baisse du Kp prévu par le NOAA, l'épisode étant déjà en déclin."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Discussion des prévisionnistes du NOAA (SWPC), émise le 05/12/2026 à 12h30 UTC",
+      "url": "https://services.swpc.noaa.gov/text/discussion.txt"
+    },
+    {
+      "label": "Copie de la discussion dans le dépôt",
+      "url": "https://github.com/Alexis-sk/aurora/blob/main/docs/sources/discussion.txt"
+    },
+    {
+      "label": "Prévision Kp à 3 jours du NOAA (SWPC)",
+      "url": "https://services.swpc.noaa.gov/text/3-day-forecast.txt"
+    },
+    {
+      "label": "Données de la page (data.json, généré le 05/12/2026 à 13h10 UTC)",
+      "url": "https://github.com/Alexis-sk/aurora/blob/main/docs/data.json"
+    },
+    {
+      "label": "Page de prévision aurores",
+      "url": "https://alexis-sk.github.io/aurora/"
+    }
+  ]
 }
