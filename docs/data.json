@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T09:48:36.951844+00:00",
+ "generated_utc": "2026-12-06T10:10:08.494117+00:00",
  "noaa_issued": "2026-12-06T00:30:00+00:00",
  "saturday": {
   "date": "2026-12-12",
@@ -1423,7 +1423,7 @@
  "discussion": {
   "file": "sources/discussion.txt",
   "issued": "2026-12-06T00:30:00+00:00",
-  "fetched_utc": "2026-12-06T09:48:36.951844+00:00"
+  "fetched_utc": "2026-12-06T10:10:08.494117+00:00"
  },
  "agreement_thresholds": {
   "bon": "écart ≤ 20 pts",
