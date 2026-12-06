@@ -25,9 +25,9 @@ jobs:
   forecast:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      # le paquet de la page a-t-il été déposé ? (même si une étape précédente a échoué)
+      uploaded: ${{ steps.upload.outcome == 'success' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -87,11 +87,32 @@ jobs:
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
         if: ${{ !cancelled() && hashFiles('docs/index.html') != '' }}
 
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - id: upload
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         if: ${{ !cancelled() && hashFiles('docs/index.html') != '' }}
         with:
           path: docs
 
+  # Publication dans un job à part, lancé automatiquement à la fin du job forecast (même run).
+  # Depuis le 21/11, GitHub ne « voit » parfois pas encore le paquet juste après son dépôt
+  # (« No artifacts named github-pages ») : le délai entre les deux jobs + une 2e tentative.
+  deploy:
+    needs: forecast
+    if: ${{ !cancelled() && needs.forecast.outputs.uploaded == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
-        if: ${{ !cancelled() && hashFiles('docs/index.html') != '' }}
+        continue-on-error: true
+
+      - name: Attente avant 2e tentative
+        if: ${{ steps.deploy.outcome == 'failure' }}
+        run: sleep 60
+
+      - id: deploy_retry
+        if: ${{ steps.deploy.outcome == 'failure' }}
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
