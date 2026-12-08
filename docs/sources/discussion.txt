@@ -1,67 +1,59 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 07 0030 UTC
+:Issued: 2026 Dec 08 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity was at low levels with C-class flare activity observed
-during the period. Regions 4587 (S04E23, Cso/beta) and 4588 (S10E34,
-Cao/beta) each developed a few additional rudimentary trailer spots this
-period, while only minor changes were observed in the remaining two
-active regions on the visible disk.
+Solar activity continued at low levels with minor C-class flare activity
+observed. Region 4587 (S04E09, Dai/beta-gamma) evolved during the
+period, gaining additional spots around the leader spot while additional
+trailing spots also developed. Region 4588 (S11E21, Cao/beta) exhibited
+signs of decay, losing many of its trailer spots. The remaining regions
+were either stable or showing slight decay since last reporting period.
 
-A CME associated with an eruption in the vicinity of Region 4589 at
-around 05/2300 UTC, and first visible in LASCO C2 imagery off the SW
-after 06/0600 UTC, has been analyzed to have a potential Earth-directed
-component with an estimated arrival of 09 Dec.
-
-Other activity included an impulsive C1.4 flare at 06/1724 UTC,
-accompanied by a Type-II radio sweep (estimated velocity 521 km/s), from
-an area of emerging flux near N15W05. EUV darkening was observed in the
-vicinity of the eruption site following the flare, however, no
-coronagraph imagery was yet available for this event.
+No Earth-directed CMEs were observed in available coronagraph imagery.
 
 .Forecast...
 Solar activity is expected to be at low levels, with a slight chance for
-M-class flare (R1-R2/Minor-Moderate) activity, on 07-09 Dec.
+M-class flare (R1-R2/Minor-Moderate) activity, on 08-10 Dec.
 
 Energetic Particle
 
 .24 hr Summary...
 The greater than 2 MeV electron flux reached high levels with a peak
-flux of 2,622 pfu observed. The greater than 10 MeV proton flux remained
-at background levels.
+flux of 3,431 pfu observed at 07/1630 UTC. The greater than 10 MeV
+proton flux remained at background levels.
 
 .Forecast...
 The greater than 2 MeV electron flux is expected to reach high levels on
-07-09 Dec. The greater than 10 MeV proton flux is expected to remain at
-background levels through 09 Dec.
+08-10 Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 10 Dec.
 
 Solar Wind
 
 .24 hr Summary...
-Solar wind parameters suggested the continued influence of a negative
-polarity CH HSS. Total magnetic field strength reached a peak of 12 nT
-and the Bz component reached as far south as -7 nT. Solar wind speeds
-varied between ~350-460 km/s and increased to about 550 km/s near
-periods end. Phi angle was predominantly oriented in the negative solar
-sector.
+Solar wind parameters reflected the continued, yet waning influence of a
+negative polarity CH HSS. Total magnetic field strength reached a peak
+of 8 nT and the Bz component reached as far south as -7 nT. Solar wind
+speeds averaged between ~500 km/s to a peak of 609 km/s. Phi angle was
+predominantly oriented in the negative solar sector.
 
 .Forecast...
 The solar wind environment is expected to remain mildly enhanced over
-07-09 Dec due to continued negative polarity CH HSS influences. An
+08-10 Dec due to continued negative polarity CH HSS influences. An
 additional enhancement is possible on 09 Dec due to the anticipated
-glancing-blow arrival of the 05 Dec CME.
+glancing-blow arrival of a CME that left the Sun on 05 Dec.
 
 Geospace
 
 .24 hr Summary...
-The geomagnetic field was at quiet to unsettled levels.
+The geomagnetic field continued at quiet to unsettled levels.
 
 .Forecast...
 The geomagnetic field is expected to be at quiet to unsettled levels on
-07-08 Dec as negative polarity CH HSS influences continue. Periods of
-active conditions are likely on 09 Dec due to a combination of continued
+08-10 Dec as negative polarity CH HSS influences continue. Periods of
+active conditions are likely, with a slight chance for an isolated
+period of G1 Minor storming, on 09 Dec due to a combination of continued
 CH HSS influences and the possible glancing-blow arrival of the 05 Dec
 CME.
