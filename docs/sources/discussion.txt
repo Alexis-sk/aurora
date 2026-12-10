@@ -1,16 +1,22 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 10 0030 UTC
+:Issued: 2026 Dec 10 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
 Solar activity was at very low to low levels. The largest flare was a
-C1.6 at 09/0527 UTC from Region 4587 (S03W18, Dki/beta), which continued
-to exhibit growth over the period. Slight decay was observed in Region
-4588 (S11W06, Cao/beta).
+C1.6 at 10/0942 UTC from Region 4588 (S12W12, Cai/beta-gamma). Slight
+growth was observed in the northern portion of Region 4588 as well as
+re-emergence of spots in Region 4590 (N15W53, Bxi/beta). New spot
+emergence was observed in the northern intermediate area of Region 4587
+(S03W25, Dki/beta) while the south central area was in decay. The leader
+spots of the region appeared to be consolidating.
 
-No Earth-directed CMEs were observed in available coronagraph imagery.
+A slow moving CME was first observed in STEREO A COR2 imagery at 10/0353
+UTC. The source location was unclear. Initial analysis indicated no
+Earth-directed component. Further analysis will be conducted as imagery
+becomes available.
 
 .Forecast...
 Solar activity is expected to be at low levels, with a slight chance for
@@ -31,17 +37,14 @@ background levels through 12 Dec.
 Solar Wind
 
 .24 hr Summary...
-Solar wind parameters reflected the continued minor and waning influence
-of a negative polarity CH HSS. Total field ranged from 1-5 nT while the
-Bz component was between +4/-5 nT. Solar wind speed decreased from
-approximately 490 km/s to near 410 km/s. Phi angle was variable during
-the summary period, with a tendency for negative orientation (towards
-the Sun).
+Solar wind parameters returned to nominal levels. Total field ranged
+from 3-6 nT while the Bz component was between +4/-5 nT. Solar wind
+speed ranged from 387-444 km/s. Phi angle was variable during the
+summary period, while the overall trend was in a negative orientation
+(towards the Sun).
 
 .Forecast...
-The solar wind environment is expected to remain mildly enhanced over 10
-Dec due to continued negative polarity CH HSS influences. A return to
-background conditions is expected over 11-12 Dec.
+Near nominal solar wind conditions are expected for 10-12 Dec.
 
 Geospace
 
@@ -49,4 +52,4 @@ Geospace
 The geomagnetic field was at quiet to unsettled levels.
 
 .Forecast...
-Quiet to unsettled levels are expected on 10-12 Dec.
+Mostly quiet conditions are expected on 10-12 Dec.
