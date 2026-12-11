@@ -1,50 +1,16 @@
 {
-  "generated_utc": "2026-12-10T17:41:03+00:00",
-  "status": "analyse",
-  "test": true,
+  "generated_utc": "2026-12-11T04:11:43+00:00",
+  "status": "ras",
+  "test": false,
   "saturday": "2026-12-12",
   "kp_max": 1.67,
   "recommendation": {
     "site": "Tromsø",
-    "score": 0.6561333333333335
+    "score": 0.6654666666666668
   },
-  "data_generated_utc": "2026-12-10T17:39:41.132826+00:00",
-  "title": "[TEST] KP max > 4 — nuit du sam. 12/12 : Kp 1,67 selon le NOAA — recommandation : Tromsø (66 %)",
-  "summary": "Pour la nuit du 12/12 au 13/12, le NOAA prévoit un Kp maximal de 1,67, atteint entre 18h et 00h UTC, ce qui est très bas.\nLes prévisionnistes du NOAA n'annoncent ni trou coronal ni CME dirigée vers la Terre : ils attendent un vent solaire quasi nominal et un champ géomagnétique surtout calme, sans orage de niveau G.\nTromsø est recommandé (66 %, contre 27 % pour Grindavík), avec une fenêtre entre 18h et 00h UTC (19h à 01h heure locale), où le modèle de référence donne un ciel presque dégagé.\nLa confiance est faible : l'activité géomagnétique est minimale, la nuit n'est couverte qu'à moitié par le NOAA et les modèles météo divergent fortement à Tromsø.",
-  "sections": [
-    {
-      "title": "Activité solaire",
-      "text": "La discussion des prévisionnistes du NOAA utilisée ici a été émise le 10/12 à 12h30 UTC et a bien été rafraîchie pendant ce run.\n\nCe que dit le NOAA :\n- L'activité solaire a été très faible à faible, avec une éruption maximale de classe C1.6 le 10/12 à 09h42 UTC dans la région 4588. Le NOAA prévoit une activité faible, avec une légère possibilité d'éruptions de classe M du 10 au 12/12.\n- Une CME lente a été observée le 10/12 à 03h53 UTC par STEREO A. Sa source n'est pas claire et l'analyse initiale n'indique aucune composante dirigée vers la Terre, mais le NOAA précise que l'analyse se poursuit.\n- Le vent solaire est revenu à des valeurs nominales (387 à 444 km/s) et doit le rester du 10 au 12/12. La discussion ne mentionne aucun trou coronal.\n- Le NOAA prévoit des conditions surtout calmes du 10 au 12/12, sans orage géomagnétique.\n\nMon interprétation : rien dans ce bulletin ne justifie une hausse du Kp pour samedi soir. Le Kp de 1,67 est cohérent avec ce scénario calme. La prévision d'ensemble du GFZ incluse dans les données plafonne à 3,67 dans son scénario le plus haut, donc même l'hypothèse la plus favorable reste sous le seuil de 4. Le seul élément à surveiller est la CME lente, si une analyse ultérieure lui trouvait une composante dirigée vers la Terre."
-    },
-    {
-      "title": "Météo Grindavík",
-      "text": "Le ciel est entièrement couvert toute la nuit selon le modèle de référence, et les trois modèles concordent, avec une couverture de 93 à 100 %. Les nuages bas et moyens sont omniprésents, ce qui exclut toute observation.\n- Il pleut faiblement toute la nuit, avec un maximum de 2,5 mm entre 21h et 00h UTC.\n- Le vent est faible (2 à 13 km/h) et la température reste autour de 2 °C.\n- La nuit noire commence à 18h UTC.\nConclusion : Grindavík est à écarter pour samedi, quelle que soit l'activité."
-    },
-    {
-      "title": "Météo Tromsø",
-      "text": "Le modèle de référence (MET Norway) donne un ciel presque dégagé entre 15h et 00h UTC, avec une couverture de 0 à 20 %, puis une couverture qui monte à 41 à 77 % entre 00h et 03h UTC et autour de 78 % jusqu'à 09h UTC.\n- Les modèles divergent fortement : ECMWF voit environ 80 % de nuages toute la nuit, tandis qu'ICON prévoit un ciel totalement dégagé. Le ciel dégagé de début de nuit n'est donc pas acquis.\n- Les données par étage indiquent environ 80 % de nuages bas sur toute la nuit, ce qui contredit le modèle de référence et rejoint ECMWF. Je ne sais pas de quel modèle provient ce découpage par étage : c'est un point à vérifier.\n- Il ne pleut pas. Le vent souffle à environ 20 km/h avec des rafales de 32 à 36 km/h en soirée, puis faiblit après minuit.\n- Il fait froid : de -5 °C en soirée à -12 °C en fin de nuit.\n- Il fait nuit noire dès 15h UTC."
-    },
-    {
-      "title": "Lune",
-      "text": "La Lune est un mince croissant, éclairé de 12 % en début de nuit à 16 % au matin, donc très peu gênant.\n- À Tromsø, elle reste sous l'horizon toute la nuit.\n- À Grindavík, elle n'est levée qu'entre 15h et 18h UTC, juste au-dessus de l'horizon, puis se couche."
-    },
-    {
-      "title": "Décision",
-      "text": "Le score de la page recommande Tromsø (66 %, contre 27 % pour Grindavík). Ce score repose surtout sur la nuit noire et le ciel dégagé du modèle de référence, car le Kp est très bas.\n\nAttention : la nuit est partielle. Le NOAA ne couvre que 3 tranches sur 6, de 15h à 00h UTC, et le bulletin de 00h30 UTC complètera la seconde moitié de la nuit.\n\nMon interprétation : si tu dois choisir, c'est Tromsø, entre 18h et 00h UTC (19h à 01h heure locale). Tromsø se trouve sous l'ovale auroral, si bien qu'une aurore faible reste possible même avec un Kp bas, mais il ne faut pas s'attendre à un spectacle marqué. La confiance est faible, à la fois sur l'activité et sur la météo.\n\nCe qui pourrait faire changer d'avis :\n- une composante dirigée vers la Terre de la CME lente du 10/12 dans les prochains bulletins du NOAA ;\n- un rapprochement des modèles météo à Tromsø, dans un sens ou dans l'autre ;\n- le bulletin du NOAA de 00h30 UTC, qui couvrira la fin de la nuit."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Discussion des prévisionnistes du NOAA (copie du 10/12, 12h30 UTC)",
-      "url": "https://github.com/Alexis-sk/aurora/blob/main/docs/sources/discussion.txt"
-    },
-    {
-      "label": "Données de prévision (Kp NOAA, nuages, météo, lune)",
-      "url": "https://alexis-sk.github.io/aurora/data.json"
-    },
-    {
-      "label": "Page de prévision aurores",
-      "url": "https://alexis-sk.github.io/aurora/"
-    }
-  ]
+  "data_generated_utc": "2026-12-11T04:10:57.168948+00:00",
+  "title": "RAS aurores : Kp max nuit de samedi = 1,67, pas d'envoi.",
+  "summary": "Pour la nuit du 12/12 au 13/12, le NOAA prévoit un Kp maximal de 1,67, sous le seuil de 4 : pas d'analyse détaillée.",
+  "sections": [],
+  "sources": []
 }
