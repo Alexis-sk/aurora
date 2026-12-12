@@ -1,47 +1,52 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 11 1230 UTC
+:Issued: 2026 Dec 12 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity was at very low to low levels. The largest flares were
-two C2.0 at 10/1839 UTC from Region 4588 (S12W26, Cao/beta) and 10/2245
-UTC from Region 4590 (N16W67, Dai/beta-gamma). Slight decay was observed
-in Region 4588 and in the smaller intermediate spots of Region 4587
-(S03W39, Dki/beta). Region 4590 continued to show growth and
-consolidation. New Region 4591 (N18W26, Axx/alpha) was numbered.
+Solar activity was at low to very low levels with only a few minor
+C-class flares observed. Region 4590 (N16W74, Dao/beta) continued to
+grow yet consolidate spots as it approached the western limb. This
+region produced the only C-class flares of the period: a pair of C1.1
+flares at 11/0817 UTC and 11/1306 UTC respectively. Slight decay was
+observed in both Region 4587 (S03W46, Dko/beta) and Region 4588 (S12W33,
+Cao/beta). New Region 4591 (N18W33, Axx/alpha) was numbered, but was
+showing significant decay by the end of the period.
 
-No Earth-directed CMEs were observed in available satellite imagery.
+From approximately 11/0630 UTC to 11/1630 UTC, a large filament was
+observed lifting off the southern solar disk in SUVI/304 imagery, with
+associated dimming visible in SUVI/195 imagery. An associated CME was
+first seen in LASCO C2 imagery around 11/1512 UTC and is currently being
+analyzed.
 
 .Forecast...
-Solar activity is expected to be at low levels, with a slight chance for
-M-class flare (R1-R2/Minor-Moderate) activity on 11-13 Dec.
+Solar activity is expected to be at low levels, with a decreasing slight
+chance for M-class flare (R1-R2/Minor-Moderate) activity on 12-14 Dec.
 
 Energetic Particle
 
 .24 hr Summary...
 The greater than 2 MeV electron flux reached high levels with a peak
-flux of 3,431 pfu observed at 10/1455 UTC. The greater than 10 MeV
+flux of 3,900 pfu observed at 11/1420 UTC. The greater than 10 MeV
 proton flux remained at background levels.
 
 .Forecast...
 The greater than 2 MeV electron flux is expected to reach high levels on
-11-12 Dec. Normal to moderate levels are expected on 13 Dec due to CH
-HSS influences. The greater than 10 MeV proton flux is expected to
-remain at background levels through 13 Dec.
+12-14 Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 13 Dec.
 
 Solar Wind
 
 .24 hr Summary...
-Solar wind parameters were at nominal levels. Total field ranged from
-2-7 nT while the Bz component was between +6/-5 nT. Solar wind speed
-ranged from ~340-450 km/s. Phi angle was predominantly negative (towards
-the Sun).
+Solar wind parameters were at nominal levels. Total field averaged
+between 5-8 nT, the Bz component was between +/-7 nT, and solar wind
+speed ranged from ~360-480 km/s. Phi angle was predominantly negative
+(towards the Sun).
 
 .Forecast...
-Near nominal solar wind conditions are expected for 11-12 Dec.
-Enhancements from a positive polarity CH HSS are expected on 13 Dec.
+Near nominal solar wind conditions are expected on 12 Dec. Enhancements
+from a positive polarity CH HSS are expected on 13-14 Dec.
 
 Geospace
 
@@ -49,6 +54,6 @@ Geospace
 The geomagnetic field was quiet to unsettled.
 
 .Forecast...
-Mostly quiet conditions are expected on 11-12 Dec. Unsettled to active
-levels are likely on 13 Dec due to the anticipated positive polarity CH
-HSS.
+Mostly quiet conditions are expected on 12 Dec. Unsettled to active
+levels are expected, with a chance for isolated G1 (Minor) storming, on
+13-14 Dec due to the anticipated positive polarity CH HSS.
