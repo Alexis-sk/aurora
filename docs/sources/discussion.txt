@@ -1,60 +1,56 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 14 1230 UTC
+:Issued: 2026 Dec 15 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity was at low levels. Most of the periods C-flare activity
-originated from a region beyond the west limb, the largest of which was
-a C5.2 flare at 13/2351 UTC. Region 4588 (S11W67, Cao/beta) produced a
-C2.5 flare at 13/2326 UTC.
-
-Continued decay was observed in both Region 4587 (S03W82, Cso/beta) and
-Region 4588 as they neared the western limb. Region 4592 (N18E43,
-Cso/beta) added a small trailer spot, but remained inactive.
-
-No Earth-directed CMEs were observed.
+Solar activity was at very low levels. Region 4588 (S11W81, Bxo/beta)
+simplified during the reporting period. Region 4587 (N03, L=112) began
+rotating off the visible disk. Region 4592 (N17E31, Hrx/alpha) largely
+lost its trailing spots. No Earth-directed CMEs were observed this
+reporting period.
 
 .Forecast...
-Solar activity is likely to be low with a slight chance for an M-class
-flare (R1/R2-Minor/Moderate radio blackouts) on 14-16 Dec.
+Solar activity is likely to be very low with a chance for C-class flares
+on 15-17 Dec.
 
 Energetic Particle
 
 .24 hr Summary...
-The greater than 2 MeV electron flux reached high levels with a peak of
-1,313 pfu at 13/1800 UTC. The greater than 10 MeV proton flux remained
-at background levels.
+The greater than 2 MeV electron flux reached moderate levels with a peak
+flux of 854 pfu at 14/1410 UTC. The greater than 10 MeV proton flux
+remained at background levels.
 
 .Forecast...
 The greater than 2 MeV electron flux is expected to be at moderate to
-high levels on 14-16 Dec. The greater than 10 MeV proton flux is
-expected to remain at background levels through 16 Dec.
+high levels through 17 Dec. The greater than 10 MeV proton flux is
+expected to remain at background levels through 17 Dec.
 
 Solar Wind
 
 .24 hr Summary...
-Solar wind parameters were at nominal levels through about 13/1800 UTC.
-Total field was at a steady 3-4 nT, Bz was mainly north, solar wind
-speed was around 350 km/s, and Phi angle was in a mostly northward
-orientation. Just after 13/1800 UTC, a weak magnetic enhancement was
-observed. Total field began a gradual increase to reach a peak near 10
-nT, with Bz increasing to near 9 nT simultaneously. Solar wind speeds
-gradually increased to a peak of near 435 km/s. The Phi angle rotated to
-a mostly southward orientation after about 13/2230 UTC.
+Solar wind parameters reflected very weak CH HSS influences. Total
+magnetic field (Bt) averaged 8 nT, with the Bz (north-south) component
+largely negative throughout the reporting period, with several sustained
+deflections of equal or slightly greater than -5 nT, especially in the
+second half of the period. Solar wind speeds very gradually increased
+from an average of 400 km/s in the first half of the period to an
+average of 450 km/s by the end. Phi was predominantly positive (away
+from the Sun).
 
 .Forecast...
-A weakly enhanced solar wind environment is likely to persist on 14 Dec
-before beginning to subside by 15-16 Dec as influence from a positive
-polarity CH HSS persists then weakens.
+A weakly enhanced solar wind environment is likely to persist on 15 Dec
+before beginning to subside into 16 Dec as influence from a positive
+polarity CH HSS persists then weakens. An additional enhancement is
+anticipated on 17 Dec due to negative polarity CH HSS influences.
 
 Geospace
 
 .24 hr Summary...
-The geomagnetic field was at quiet to unsettled levels.
+Geomagnetic field activity was at quiet to active levels.
 
 .Forecast...
-Quiet to isolated active conditions, with a chance for G1 (Minor)
-storming, are expected on 14-15 Dec. Unsettled levels are expected on 16
-Dec due to diminishing positive polarity CH HSS.
+Quiet and unsettled conditions are expected on 15 Dec with mostly quiet
+levels prevailing by late on 16 Dec. Active conditions are likely on 17
+Dec under negative polarity CH HSS effects.
