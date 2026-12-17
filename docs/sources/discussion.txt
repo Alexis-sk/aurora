@@ -1,14 +1,19 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 17 0030 UTC
+:Issued: 2026 Dec 17 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity was at very low levels. Region 4592 (N18E11, Hrx/alpha)
-and Region 4593 (S18E43, Dro/beta) remained relatively quiet while only
-producing background enhancements to X-ray flux. No Earth-directed CMEs
-were observed in available coronagraph imagery.
+Solar activity was at very low levels. Region 4592 (N17W05, Hrx/alpha)
+and Region 4593 (S18E38, Cri/beta) remained relatively quiet while only
+producing background enhancements to X-ray flux.
+
+A CME first became visible in STEREO coronagraph imagery at 17/0408 UTC
+and in LASCO C2 imagery as a partial halo at 17/0548 UTC. This eruption
+is associated with EUV waves observed in GOES SUVI 195 and 284 imagery.
+Modeling indicates an arrival at Earth either very late on 19 Dec or
+early 20 Dec.
 
 .Forecast...
 Solar activity is likely to remain at very low levels with a slight
@@ -29,11 +34,12 @@ expected to remain at background levels through 19 Dec.
 Solar Wind
 
 .24 hr Summary...
-The solar wind environment remained weakly enhanced due to declining
-positive polarity CH HSS influences. Total field ranged 2-6 nT and the
-Bz component was predominantly +/- 4 nT with a few short lived southward
-deflections reaching -5 nT. Solar wind speeds underwent a gradual
-decrease from ~440 km/s to ~410 km/s by the end of the period.
+The solar wind environment reflected background conditions. Total
+magnetic field (Bt) averaged a fairly consistent 5 nT, and the Bz
+component was predominantly +/- 4 nT with a only few very short-lived
+southward deflections reaching -5 nT. Solar wind speeds continued
+gradually decreasing from ~400 km/s to ~350 km/s by the end of the
+period. The phi angle was predominantly positive (away from the Sun).
 
 .Forecast...
 Negative polarity CH HSS influences are likely to begin by mid UTC-day
@@ -46,8 +52,8 @@ Geospace
 Geomagnetic field activity was quiet.
 
 .Forecast...
-Unsettled to active levels are then expected on 17 Dec as negative
-polarity CH HSS effects begin. Quiet to unsettled conditions, with a
-chance for occasional active periods, are expected on 18 Dec. Mostly
-quiet levels, with early isolated unsettled periods, are then expected
-on 19 Dec as CH HSS effects begin to wane.
+Unsettled to active levels are expected on 17 Dec as negative polarity
+CH HSS effects begin. Quiet to unsettled conditions, with a chance for
+occasional active periods, are expected on 18 Dec. Mostly quiet levels,
+with early isolated unsettled periods, are then expected on 19 Dec as CH
+HSS effects begin to wane.
