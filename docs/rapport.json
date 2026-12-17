@@ -1,16 +1,16 @@
 {
-  "generated_utc": "2026-12-17T04:11:52+00:00",
+  "generated_utc": "2026-12-17T13:06:44+00:00",
   "status": "ras",
   "test": false,
   "saturday": "2026-12-19",
-  "kp_max": 2.0,
+  "kp_max": 3.33,
   "recommendation": {
     "site": "Grindavík",
-    "score": 0.5088453224105685
+    "score": 0.4635119890772351
   },
-  "data_generated_utc": "2026-12-17T04:11:00.505306+00:00",
-  "title": "RAS aurores : Kp max nuit de samedi = 2, pas d'envoi.",
-  "summary": "Pour la nuit du 19/12 au 20/12, le NOAA prévoit un Kp maximal de 2, sous le seuil de 4 : pas d'analyse ni d'alerte.",
+  "data_generated_utc": "2026-12-17T13:05:55.785284+00:00",
+  "title": "RAS aurores : Kp max nuit de samedi = 3,33, pas d'envoi.",
+  "summary": "Pour la nuit du 19/12 au 20/12, le NOAA prévoit un Kp maximal de 3,33 (bulletin du 17/12 à 12h30 UTC, nuit encore partielle avec 3 tranches sur 6), sous le seuil d'alerte de 4.",
   "sections": [],
   "sources": []
 }
