@@ -1,23 +1,23 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 17 1230 UTC
+:Issued: 2026 Dec 18 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity was at very low levels. Region 4592 (N17W05, Hrx/alpha)
-and Region 4593 (S18E38, Cri/beta) remained relatively quiet while only
-producing background enhancements to X-ray flux.
+Solar activity was at very low levels following minor B-level
+enhancements. Region 4592 (N17W02, Hrx/alpha) and Region 4593 (S18E31,
+Cso/beta) remained relatively quiet. Both regions exhibited decay over
+the period.
 
-A CME first became visible in STEREO coronagraph imagery at 17/0408 UTC
-and in LASCO C2 imagery as a partial halo at 17/0548 UTC. This eruption
-is associated with EUV waves observed in GOES SUVI 195 and 284 imagery.
-Modeling indicates an arrival at Earth either very late on 19 Dec or
-early 20 Dec.
+Additional modeling of the CME eruption, mentioned in the previous
+discussion, was accomplished and indicated a potential arrival at Earth
+late on 20 Dec to early 21 Dec. The additional analysis indicted a
+slower speed, thus a later arrival time.
 
 .Forecast...
 Solar activity is likely to remain at very low levels with a slight
-chance for isolated C-class flare activity through 19 Dec.
+chance for isolated C-class flare activity through 20 Dec.
 
 Energetic Particle
 
@@ -28,23 +28,23 @@ levels.
 
 .Forecast...
 The greater than 2 MeV electron flux is expected to remain at normal to
-moderate levels through 19 Dec. The greater than 10 MeV proton flux is
-expected to remain at background levels through 19 Dec.
+moderate levels through 19 Dec, likely returning to high levels by 20
+Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 20 Dec.
 
 Solar Wind
 
 .24 hr Summary...
-The solar wind environment reflected background conditions. Total
-magnetic field (Bt) averaged a fairly consistent 5 nT, and the Bz
-component was predominantly +/- 4 nT with a only few very short-lived
-southward deflections reaching -5 nT. Solar wind speeds continued
-gradually decreasing from ~400 km/s to ~350 km/s by the end of the
-period. The phi angle was predominantly positive (away from the Sun).
+The solar wind environment reflected near background conditions. Total
+magnetic field (Bt) averaged near 5 nT, the Bz component was
+predominantly +/- 4 nT, and solar wind speeds hovered between ~350 km/s
+to ~400 km/s. The phi angle was predominantly positive (away from the
+Sun).
 
 .Forecast...
-Negative polarity CH HSS influences are likely to begin by mid UTC-day
-on 17 Dec and then persist through 19 Dec. Enhancements to solar wind
-parameters are anticipated to be mild at best at this time.
+Negative polarity CH HSS influences are likely by early 18 Dec,
+persisting through 19 Dec. Additional enhancements are then expected by
+mid-late day on 20 Dec with the anticipated arrival of the 17 Dec CME.
 
 Geospace
 
@@ -52,8 +52,9 @@ Geospace
 Geomagnetic field activity was quiet.
 
 .Forecast...
-Unsettled to active levels are expected on 17 Dec as negative polarity
-CH HSS effects begin. Quiet to unsettled conditions, with a chance for
-occasional active periods, are expected on 18 Dec. Mostly quiet levels,
-with early isolated unsettled periods, are then expected on 19 Dec as CH
-HSS effects begin to wane.
+Quiet to unsettled conditions, with a chance for occasional active
+periods, are expected on 18-19 Dec as a -CH HSS moves into a
+geoeffective position. By 20 Dec, combined CH/CME effects from the 17
+Dec CME are anticipated, elevating the geomagnetic response to active
+levels with G1 (Minor) storm levels likely and a chance for an isolated
+G2 (Mod) storming period.
