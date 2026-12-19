@@ -1,50 +1,16 @@
 {
-  "generated_utc": "2026-12-18T13:07:51+00:00",
-  "status": "analyse",
+  "generated_utc": "2026-12-19T04:07:19+00:00",
+  "status": "ras",
   "test": false,
   "saturday": "2026-12-19",
-  "kp_max": 5.0,
+  "kp_max": 3.33,
   "recommendation": {
     "site": "Grindavík",
-    "score": 0.5275119890772352
+    "score": 0.47164532241056845
   },
-  "data_generated_utc": "2026-12-18T13:06:12.919559+00:00",
-  "title": "KP max > 4 — nuit du sam. 19/12 : Kp 5 selon le NOAA — recommandation : Grindavík (53 %)",
-  "summary": "Pour la nuit du 19/12 au 20/12, le NOAA prévoit un Kp maximal de 5, atteint entre 03h et 06h UTC, puis encore 4,67 entre 06h et 09h UTC.\nLes prévisionnistes du NOAA attribuent l'activité de samedi à un flux de vent solaire rapide issu d'un trou coronal et n'y attendent que des conditions calmes à instables, avec des périodes actives possibles ; l'orage G1, avec un G2 isolé possible, est annoncé pour le 20/12 avec l'arrivée d'une CME.\nGrindavík est recommandé (53 %, contre 49 % pour Tromsø), avec une fenêtre entre 18h et 00h UTC (18h à 00h heure locale) sous un ciel dégagé selon le modèle de référence, mais avant le pic d'activité et sous une lune gibbeuse haute.\nLa confiance est faible : le pic de Kp tombe sous un ciel couvert sur les deux sites, et le NOAA situe désormais l'arrivée de la CME plus tard, ce qui rend le Kp 5 de la fin de nuit fragile.",
-  "sections": [
-    {
-      "title": "Activité solaire",
-      "text": "Les données proviennent de la discussion des prévisionnistes du NOAA émise le 18/12 à 12h30 UTC, rafraîchie pendant ce run.\n\nCe que dit le NOAA :\n- L'activité solaire est très faible, sans éruption notable. Les régions 4592 et 4593 restent calmes, la seconde ayant un peu grossi, et deux nouvelles régions (4594 et 4595) ont été numérotées. Le NOAA prévoit au plus quelques éruptions isolées de classe C jusqu'au 20/12.\n- Le vent solaire est resté proche des conditions de fond, entre 350 et 400 km/s environ, avec un champ magnétique total d'environ 5 nT.\n- Le flux de vent rapide issu d'un trou coronal de polarité négative devrait se faire sentir dès la fin du 18/12 et persister le 19/12. Pour les 18 et 19/12, le NOAA prévoit des conditions calmes à instables, avec une chance de périodes actives.\n- La CME du 17/12 a été remodélisée avec une vitesse plus faible. Le NOAA situe son arrivée entre la fin du 20/12 et le début du 21/12 dans la partie solaire, et en milieu ou fin de journée du 20/12 dans la partie vent solaire. Le 20/12, les effets combinés du trou coronal et de la CME devraient porter l'activité au niveau actif, avec un orage G1 probable et une chance de période G2 isolée.\n\nMon interprétation : le Kp de 5 prévu entre 03h et 06h UTC le 20/12 arrive avant la fenêtre d'arrivée de la CME donnée dans le texte. Pour la nuit de samedi, le texte décrit surtout l'effet du trou coronal, ce qui correspond plutôt à un Kp de 3 à 4. La prévision d'ensemble du GFZ incluse dans les données reste d'ailleurs très basse sur ces créneaux (médiane de 0,33). Le pic de 5 me paraît donc incertain."
-    },
-    {
-      "title": "Météo Grindavík",
-      "text": "Les chiffres viennent du modèle de référence (DMI), comparé à ECMWF et ICON. Grindavík est à l'heure UTC.\n\n- Entre 18h et 21h UTC, le ciel est dégagé selon le modèle de référence (0 %), avec 30 % pour ECMWF et 5 % pour ICON. Les modèles concordent moyennement. Le vent est faible (9 km/h) et il fait -7 °C. C'est le meilleur créneau du site, mais le Kp n'y est que de 2.\n- Entre 21h et 00h UTC, la couverture reste faible (22 %, uniquement des nuages hauts), mais ICON en annonce 63 % et les modèles divergent. Le Kp monte à 3,33.\n- À partir de 00h UTC, le ciel se couvre : 93 % de nuages hauts entre 00h et 03h UTC, puis 98 % entre 03h et 06h UTC avec des nuages moyens (97 %) et des rafales à 62 km/h, et enfin 100 % entre 06h et 09h UTC avec des rafales à 71 km/h. Les modèles concordent sur cette dégradation au moment du pic de Kp.\n- Entre 15h et 18h UTC, le ciel est dégagé mais il ne fait pas encore nuit noire.\n\nEn résumé, Grindavík offre un ciel clair en début de soirée, mais il se ferme justement quand l'activité prévue culmine."
-    },
-    {
-      "title": "Météo Tromsø",
-      "text": "Les chiffres viennent du modèle de référence (MET Norway), comparé à ECMWF et ICON. Tromsø est à UTC+1.\n\n- Entre 15h et 18h UTC, le ciel est couvert à 100 %.\n- Entre 18h et 21h UTC, la couverture tombe à 76 % selon le modèle de référence, mais ECMWF (91 %) et ICON (99 %) sont plus pessimistes.\n- Entre 21h et 00h UTC (22h à 01h heure locale), c'est la meilleure tranche avec 56 % de couverture et des éclaircies possibles (entre 21 % et 74 % selon les heures). Ce sont cependant surtout des nuages bas (71 %), qui gênent davantage, et ECMWF (77 %) comme ICON (96 %) en annoncent bien plus. Le Kp y est de 3,33.\n- De 00h à 09h UTC, les modèles concordent sur un ciel couvert à 99 ou 100 %, avec des nuages bas qui atteignent 97 % en fin de nuit. Le pic de Kp tombe donc sous un ciel bouché.\n- Il fait doux (de 3 à 6 °C), sans précipitations, avec un vent d'environ 25 km/h et des rafales vers 43 km/h.\n\nEn résumé, Tromsø n'offre qu'une petite chance d'éclaircie en soirée, sous des nuages bas."
-    },
-    {
-      "title": "Lune",
-      "text": "La lune est gibbeuse et éclairée de 75 % à 81 % pendant la nuit.\n\n- À Grindavík, elle est haute dans le ciel en soirée (38° vers 18h UTC, 40° vers 21h UTC), ce qui éclaircira le ciel pendant la meilleure fenêtre météo. Elle n'est plus qu'à 9° entre 03h et 06h UTC et se couche ensuite.\n- À Tromsø, elle est levée jusqu'à environ 03h UTC (35° vers 18h UTC, 11° vers 00h UTC), puis se couche au début du pic d'activité.\n\nLa lune gênera donc la fenêtre recommandée, mais une aurore d'intensité moyenne reste visible sous une lune gibbeuse."
-    },
-    {
-      "title": "Décision",
-      "text": "Le score de la page recommande Grindavík (53 %, contre 49 % pour Tromsø). La nuit est complète, avec les six tranches de trois heures du NOAA.\n\nMon interprétation : la meilleure option est Grindavík entre 18h et 00h UTC (18h à 00h heure locale), sous un ciel dégagé et par temps froid et calme. Le Kp n'y est prévu qu'entre 2 et 3,33, et la lune sera haute. Tromsø ne vaut le coup qu'entre 21h et 00h UTC (22h à 01h heure locale), en espérant des trouées dans les nuages bas. Le pic de Kp 5, entre 03h et 06h UTC, tombe sous un ciel couvert sur les deux sites.\n\nLa confiance est faible. Plusieurs éléments pourraient faire changer d'avis :\n- une arrivée plus précoce de la CME ou un trou coronal plus actif que prévu, qui renforcerait l'activité en soirée ;\n- un report de la dégradation nuageuse à Grindavík, qui ouvrirait la fenêtre du pic ;\n- à l'inverse, un ciel moins dégagé que prévu à Grindavík en soirée, puisque ECMWF y voit déjà jusqu'à 30 % de nuages.\n\nLe prochain bulletin du NOAA (samedi 00h30 UTC) et le run de samedi 04h00 UTC permettront de confirmer."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Discussion des prévisionnistes du NOAA (SWPC), émise le 18/12 à 12h30 UTC (copie du dépôt)",
-      "url": "https://github.com/Alexis-sk/aurora/blob/main/docs/sources/discussion.txt"
-    },
-    {
-      "label": "Données de prévision (Kp du NOAA, nuages multi-modèles, météo, lune)",
-      "url": "https://alexis-sk.github.io/aurora/data.json"
-    },
-    {
-      "label": "Page de prévision aurores",
-      "url": "https://alexis-sk.github.io/aurora/"
-    }
-  ]
+  "data_generated_utc": "2026-12-19T04:06:01.207645+00:00",
+  "title": "RAS aurores : Kp max nuit de samedi = 3,33, pas d'envoi.",
+  "summary": "Pour la nuit de ce samedi 19/12 au dimanche 20/12, le NOAA prévoit un Kp maximal de 3,33, sous le seuil de 4 : pas d'analyse détaillée.",
+  "sections": [],
+  "sources": []
 }
