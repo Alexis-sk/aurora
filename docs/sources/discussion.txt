@@ -1,15 +1,15 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 19 0030 UTC
+:Issued: 2026 Dec 19 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity was at very low levels following B-level enhancements.
-Region 4593 (S18E16, Cao/beta) and Region 4594 (N14E44, Bxo/beta)
-exhibited growth during the period, both gaining leader spots as well as
-overall areal gains. Regions 4592 (N17W17, Hrx/alpha) and 4595 (S01W36,
-Bxo/beta) were stable and inactive.
+Solar activity was at very low levels following a few B-level
+enhancements. Region 4593 (S18E09, Cao/beta) and Region 4594 (N14E38,
+Bxo/beta) exhibited slight growth during the period, both gaining leader
+spots as well as overall areal gains. Region 4592 (N17W24, Hrx/alpha)
+was stable and inactive. Region 4595 (S01, L=009) decayed to plage.
 
 No Earth directed CMEs were observed in available coronagraph imagery.
 
@@ -34,10 +34,12 @@ Solar Wind
 
 .24 hr Summary...
 The solar wind environment was indicative of a background solar wind
-regime. Total magnetic field (Bt) averaged near 5 nT, the Bz component
-was predominantly +/- 4 nT, and solar wind speeds decreased to end the
-period near 300 km/s. The phi angle was predominantly positive (away
-from the Sun).
+regime through most of the period. Total magnetic field (Bt) averaged
+near 5 nT, the Bz component was predominantly +/- 5 nT, and solar wind
+speeds decreased to end the period near 300 km/s. The phi angle was
+predominantly positive (away from the Sun). After about 19/0615 UTC,
+total field increased to 8 nT, Bz hit -8 nT briefly, and the phi angle
+rotated to a negative angle.
 
 .Forecast...
 Background solar wind conditions are likely to persist through 19 Dec.
@@ -47,7 +49,7 @@ are then expected by mid-late day on 20 Dec, continuing into 21 Dec.
 Geospace
 
 .24 hr Summary...
-Geomagnetic field activity was quiet.
+Geomagnetic field activity was quiet to unsettled.
 
 .Forecast...
 Quiet conditions are expected on 19 Dec under a nominal solar wind
