@@ -1,12 +1,12 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 21 0032 UTC
+:Issued: 2026 Dec 21 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity remained at very low levels. Regions 4592 (N17W42,
-Axx/alpha), 4593 (S17W12, Cso/beta) and 4594 (N13E18, Hrx/alpha)
+Solar activity remained at very low levels. Regions 4592 (N17W49,
+Axx/alpha), 4593 (S16W17, Cai/beta) and 4594 (N12E11, Hrx/alpha)
 continued as small, simple groups and remained quiet during the period.
 
 No new CMEs were noted in available coronagraph imagery.
@@ -31,14 +31,13 @@ Solar Wind
 
 .24 hr Summary...
 The solar wind environment continued at background levels. The total
-field averaged near 5 nT for most of the period, reaching an isolated
-maximum of 8 nT. Bz was variable between +/-4 nT for most of the period.
-Solar wind speeds slowly decreased to around 330 km/s by the end of the
-period. The phi angle slowly oscillated from a negative position to a
-mostly positive orientation.
+field fluctuated between 2-9 nT. Bz was variable between +/-7 nT for
+most of the period. Solar wind speeds were varied between 325-385 km/s.
+The phi angle slowly oscillated from a positive position to a negative
+orientation.
 
 .Forecast...
-Enhancements in the solar wind are expected early on 21 Dec with the
+Enhancements in the solar wind are expected late on 21 Dec with the
 anticipated arrival of the 17 Dec CME. These enhancements are expected
 to continue into 22 Dec. CME influence should begin to diminish by 23
 Dec.
@@ -46,10 +45,10 @@ Dec.
 Geospace
 
 .24 hr Summary...
-Geomagnetic field activity was at quiet levels.
+Geomagnetic field activity was at quiet to unsettled levels.
 
 .Forecast...
-The 17 Dec CME is anticipated to arrive early on 21 Dec, pushing
+The 17 Dec CME is anticipated to arrive late on 21 Dec, pushing
 geomagnetic responses to active levels with G1 (Minor) storm levels
 likely and a chance for an isolated G2 (Mod) storming period. CME
 effects are expected to continue on 22 Dec with unsettled to active
