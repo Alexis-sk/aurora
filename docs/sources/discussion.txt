@@ -1,22 +1,22 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 22 0030 UTC
+:Issued: 2026 Dec 22 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity was at very low levels. Region 4592 (N17, L=349) decayed
-to plage. Region 4593 (S16W23, Cri/beta) underwent minor development,
-gaining additional spots a rudimentary penumbra, but remained quiet with
-only B-level flare enhancements.
+Solar activity was at very low levels. Region 4594 (N13, L=287) joined
+Region 4592 (N17, L=350) as plage. Region 4593 (S15W29, Cri/beta)
+continued to undergo minor development, gaining additional spots with
+rudimentary penumbra, but remained quiet with only B-level flare
+enhancements.
 
 A filament eruption, roughly centered near N28W44, was observed in GONG
 H-alpha imagery beginning at approximately 21/1430 UTC. The resulting
 relatively slow CME was then first observed in LASCO C2 coronagraph
-imagery around 21/1636 UTC. Initial analysis based upon source location
-alone suggests a glancing blow to Earth at best with an arrival window
-of early 25 Dec to early 26 Dec. However, official modeling of this
-event is ongoing as of the time of this writing.
+imagery around 21/1636 UTC. Modeling indicates the bulk of the material
+will pass well ahead of Earths orbit and no impact is currently
+anticipated at Earth.
 
 .Forecast...
 Solar activity is expected to remain at very low levels with a slight
@@ -37,22 +37,20 @@ expected to remain at background levels through 24 Dec.
 Solar Wind
 
 .24 hr Summary...
-The solar wind environment was slightly disturbed, possibly indicating
-weak CME influences from an event that left the Sun on 17 Dec. Total
-field rose to 9 nT before ending the period at 1-2 nT. The Bz component
-underwent a few southward deflections reaching -5 to -7 nT, but was
-otherwise near neutral or northward. Solar wind speeds ranged ~330-385
-km/s and phi was variable.
+The solar wind environment was generally at background levels. The
+interplanetary magnetic field was quite variable, though the total field
+(Bt) generally stayed below 5 nT. The Bz (north-south) component was
+largely neutral but also quite variable. The phi angle was also highly
+variable, with a slight tendency towards positive (away from the Sun)
+orientations. Solar wind speeds gradually decreased from ~350 km/s at
+the beginning of the reporting period to ~310 km/s by the end.
 
 .Forecast...
-Lingering disturbances are likely during the early periods of 22 Oct
-before ambient-like conditions prevail and continue through most of 23
-Dec. There is an outside chance for glancing influences from a CME that
-left the Sun on 19 Dec by late 23 Dec into 24 Dec. More significant
-enhancements are expected by late on 24 Dec due to recurring positive
-polarity CH HSS influences with the possibility of added weak CME
-effects pending the results of the aforementioned modeling of 21 Dec
-filament eruption.
+Lingering disturbances are likely during the remainder of 22 Oct. There
+is an outside chance for glancing influences from a CME that left the
+Sun on 19 Dec by late 23 Dec into 24 Dec, though more significant
+enhancements are expected during that interval due to recurring positive
+polarity CH HSS influences.
 
 Geospace
 
@@ -60,9 +58,8 @@ Geospace
 Geomagnetic field activity was at quiet levels.
 
 .Forecast...
-Early unsettled periods are likely on 22 Dec before giving way to
-predominantly quiet conditions through late on 23 Dec when unsettled
-periods become possible once again. Unsettled to active levels, with a
-chance for G1 (Minor) geomagnetic storm periods, are expected on 24 Dec
-due to positive polarity CH HSS effects and possible weak CME influences
-from the 21 Dec filament eruption.
+Quiet conditions are expected to continue on 22 Dec. Unsettled to active
+levels, with a chance for G1 (Minor) geomagnetic storm periods, are
+expected on 23 Dec due to positive polarity CH HSS effects. Isolated G1
+storming periods are then anticipated on 24 Dec as those effects
+persist.
