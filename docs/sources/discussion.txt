@@ -1,19 +1,26 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 21 1230 UTC
+:Issued: 2026 Dec 22 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity remained at very low levels. Regions 4592 (N17W49,
-Axx/alpha), 4593 (S16W17, Cai/beta) and 4594 (N12E11, Hrx/alpha)
-continued as small, simple groups and remained quiet during the period.
+Solar activity was at very low levels. Region 4592 (N17, L=349) decayed
+to plage. Region 4593 (S16W23, Cri/beta) underwent minor development,
+gaining additional spots a rudimentary penumbra, but remained quiet with
+only B-level flare enhancements.
 
-No new CMEs were noted in available coronagraph imagery.
+A filament eruption, roughly centered near N28W44, was observed in GONG
+H-alpha imagery beginning at approximately 21/1430 UTC. The resulting
+relatively slow CME was then first observed in LASCO C2 coronagraph
+imagery around 21/1636 UTC. Initial analysis based upon source location
+alone suggests a glancing blow to Earth at best with an arrival window
+of early 25 Dec to early 26 Dec. However, official modeling of this
+event is ongoing as of the time of this writing.
 
 .Forecast...
 Solar activity is expected to remain at very low levels with a slight
-chance for isolated C-class flare activity through 23 Dec.
+chance for isolated C-class flare activity through 24 Dec.
 
 Energetic Particle
 
@@ -24,33 +31,38 @@ levels.
 
 .Forecast...
 The greater than 2 MeV electron flux is expected to remain at normal to
-moderate levels through 23 Dec. The greater than 10 MeV proton flux is
-expected to remain at background levels through 23 Dec.
+moderate levels through 24 Dec. The greater than 10 MeV proton flux is
+expected to remain at background levels through 24 Dec.
 
 Solar Wind
 
 .24 hr Summary...
-The solar wind environment continued at background levels. The total
-field fluctuated between 2-9 nT. Bz was variable between +/-7 nT for
-most of the period. Solar wind speeds were varied between 325-385 km/s.
-The phi angle slowly oscillated from a positive position to a negative
-orientation.
+The solar wind environment was slightly disturbed, possibly indicating
+weak CME influences from an event that left the Sun on 17 Dec. Total
+field rose to 9 nT before ending the period at 1-2 nT. The Bz component
+underwent a few southward deflections reaching -5 to -7 nT, but was
+otherwise near neutral or northward. Solar wind speeds ranged ~330-385
+km/s and phi was variable.
 
 .Forecast...
-Enhancements in the solar wind are expected late on 21 Dec with the
-anticipated arrival of the 17 Dec CME. These enhancements are expected
-to continue into 22 Dec. CME influence should begin to diminish by 23
-Dec.
+Lingering disturbances are likely during the early periods of 22 Oct
+before ambient-like conditions prevail and continue through most of 23
+Dec. There is an outside chance for glancing influences from a CME that
+left the Sun on 19 Dec by late 23 Dec into 24 Dec. More significant
+enhancements are expected by late on 24 Dec due to recurring positive
+polarity CH HSS influences with the possibility of added weak CME
+effects pending the results of the aforementioned modeling of 21 Dec
+filament eruption.
 
 Geospace
 
 .24 hr Summary...
-Geomagnetic field activity was at quiet to unsettled levels.
+Geomagnetic field activity was at quiet levels.
 
 .Forecast...
-The 17 Dec CME is anticipated to arrive late on 21 Dec, pushing
-geomagnetic responses to active levels with G1 (Minor) storm levels
-likely and a chance for an isolated G2 (Mod) storming period. CME
-effects are expected to continue on 22 Dec with unsettled to active
-conditions persisting. Diminishing CME influences are then expected by
-23 Dec, bringing geomagnetic activity back to unsettled levels.
+Early unsettled periods are likely on 22 Dec before giving way to
+predominantly quiet conditions through late on 23 Dec when unsettled
+periods become possible once again. Unsettled to active levels, with a
+chance for G1 (Minor) geomagnetic storm periods, are expected on 24 Dec
+due to positive polarity CH HSS effects and possible weak CME influences
+from the 21 Dec filament eruption.
