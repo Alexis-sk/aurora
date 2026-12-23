@@ -1,21 +1,33 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 23 0030 UTC
+:Issued: 2026 Dec 23 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity was at very low levels. New spots were observed near
-N03E36, but remained unassigned a region number due to a lack of
-activity and time elapsed since emergence. Region 4593 (S15W36,
-Dao/beta) remained relatively quiet, only producing B-level
-enhancements, and exhibited minor growth primarily in its trailing spots
-as they underwent consolidation. Analysis of a northeasterly CME, which
-was first seen in LASCO C2 coronagraph imagery at approximately 22/1400
-UTC, resulted in a far side and thus not Earth-directed determination.
-Another northeasterly CME was then observed by LASCO C2 coronagraph
-imagery at approximately 22/2112 UTC, but was determined to have
-originated from the far side or just beyond the western limb as well.
+Solar activity was at very low levels. Region 4593 (S16W43, Cro/beta)
+remained relatively quiet, only producing B-level enhancements, and
+exhibited minor growth primarily in its trailing spots as they underwent
+consolidation. New spots were observed near N03E36, but remained
+unassigned a region number due to a lack of activity and time elapsed
+since emergence. A new region is beginning to rotate onto the visible
+disk is the south; this region will be numbered when it has rotated on
+sufficiently for analysis.
+
+Several CMEs were observed this period, though none are expected to have
+an Earth-directed component. Two eruptions off the northeast, one first
+seen in LASCO C2 coronagraph imagery at approximately 22/1400 UTC and
+another observed by C2 imagery at approximately 22/2112 UTC, were
+analyzed to have a source on far side and thus not Earth-directed
+determination. A very slow eruption in the southwest, observed in C2 at
+roughly 22/1912 UTC, was also determined to likely have a farside
+source. Lastly, another eruption in the northeast was observed in C2
+starting at approximately 23/0625 UTC, with material erupting just on
+disk at the east limb in GOES SUVI 304 imagery around that time, though
+the partial-halo nature of the CME means a more explosive farside source
+cannot be necessarily ruled out. Modeling of this eruption is currently
+on going, though given the potential source locations, no Earth impact
+is currently anticipated.
 
 .Forecast...
 Solar activity is expected to remain at very low levels with a slight
@@ -39,12 +51,18 @@ Solar Wind
 
 .24 hr Summary...
 The solar wind environment largely reflected ambient-like conditions
-despite a likely solar sector boundary crossing (SSBC). Total field
-began the period slightly disturbed and ranging 1-4 nT before settling
-and ending the period at 2-3 nT. The Bz component was predominantly near
-neutral or northward. Solar wind speeds gradually decreased from ~340
-km/s to ~310 km/s. Phi oscillated between solar sectors before
-approximately 22/1548 UTC and became positive thereafter.
+until approximately 23/0555 UTC. Before this point, total magnetic field
+(Bt) averaged 2 nT, the Bz (north-south) component was fairly neutral,
+and the solar wind speed averaged 310 km/s, with a phi angle of solidly
+positive (away from the Sun) orientation after 22/1600 UTC.
+
+After this point, the density, temperature, and Bt all began to steadily
+increase, with Bt reaching a max of 18 nT at 23/1149 UTC. Bz began to
+rotate after this point as well, reaching maximum southward deflections
+of > -5 nT several times, with the largest being -13 nT at 23/1148 UTC;
+the phi angle also had a few short intervals of negative orientation.
+Solar wind speeds started increasing very slowly, reaching ~340 km/s by
+the end of the period.
 
 .Forecast...
 Enhancements to the solar wind environment due to recurrent, positive
@@ -52,7 +70,7 @@ polarity coronal hole high speed stream (CH HSS) influences are likely
 to begin by mid to late 23 Dec with faster solar wind persisting through
 most of 25 Dec. An additional disturbance is possible on 23 Dec due to
 minor glancing influences from a CME that left the Sun on 19 Dec, but
-confidence is lower end in this outcome.
+confidence is lower in this outcome.
 
 Geospace
 
