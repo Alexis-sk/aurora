@@ -1,22 +1,18 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 25 0030 UTC
+:Issued: 2026 Dec 25 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity was at low levels, with one C1.5 flare at 24/1108 UTC
-from newly numbered Region 4597 (S09E63, Hax/alpha). Region 4593
-(S15W62, Hrx/alpha), the only other numbered active region, remained
-relatively stable and quiet. Multiple CMEs were observed during the
-period with all appearing to have originated on the farside of the Sun
-or just beyond the limbs. The vast majority of these were east or
-northeastward in origin. The most impressive of these events was a full
-halo CME that was first seen in SOLAR-1 CCOR-2 coronagraph imagery at
-approximately 24/0445 UTC. This event was accompanied by a type II radio
-sweep with an estimated shock speed of 1,377 km/s, but again, was nearly
-directly away from Earth. No Earth-directed CMEs were observed during
-the period.
+Solar activity returned to very low levels. The two regions on the disk,
+Regions 4593 (S15W77, Bxo/beta) and 4597 (S09E52, Hax/alpha), remained
+stable and quiet.
+
+Multiple CMEs were observed during the period with all appearing to have
+originated on the farside of the Sun or just beyond the limbs. The vast
+majority of these were east or northeastward in origin. No
+Earth-directed CMEs were observed during the period.
 
 .Forecast...
 Solar activity is expected to remain at low levels through 26 Dec.
@@ -42,14 +38,12 @@ Solar Wind
 
 .24 hr Summary...
 The solar wind environment was indicative of a positive polarity coronal
-hole high speed stream (CH HSS) regime. Total field decreased over the
-period from 10-15 nT to 5-6 nT at the close. The Bz component of the
-field underwent frequenct southward deflections reaching minimums of -10
-to -15 nT in the early portions of the period, but became more mild only
-reaching -5 to -10 nT as the UTC-day progressed. Solar wind speeds
-gradually increased from about 500 km/s to 580 km/s during the early
-hours of the UTC-day before increasing more dramatically as speeds
-intermittently reached tops of ~680 km/s.
+hole high speed stream (CH HSS) regime. Total magnetic field (Bt)
+decreased over the period from ~10 nT to 5 nT abruptly at 24/1930 UTC.
+The Bz (north-south) component of the field was largely southward
+(negative) before that timestamp, and then became northward or neutral
+afterwards. Solar wind speeds ranged from 550 km/s to 690 km/s. The phi
+angle was predominantly positive (away from the Sun).
 
 .Forecast...
 An enhanced solar wind environment under a positive polarity CH HSS
@@ -65,13 +59,14 @@ Geospace
 
 .24 hr Summary...
 Geomagnetic field activity reached G1 (Minor) to G2 (Moderate)
-geomagnetic storm levels.
+geomagnetic storm levels prior to 25/0000 UTC, decreasing to unsettled
+conditions after.
 
 .Forecast...
-Early G1 (Minor) geomagnetic storm periods are likely on 25 Dec as CH
-HSS effects continue. Quiet to unsettled levels are then expected on 26
-Dec with a chance for isolated active periods as CH HSS effects
-gradually diminish. Active conditions are possible again om 27 Dec due
-to the aforementioned 23 Dec CME event if it were indeed Earth directed.
+G1 (Minor) geomagnetic storm periods are likely on 25 Dec as CH HSS
+effects continue. Quiet to unsettled levels are then expected on 26 Dec
+with a chance for isolated active periods as CH HSS effects gradually
+diminish. Active conditions are possible again om 27 Dec due to the
+aforementioned 23 Dec CME event if it were indeed Earth directed.
 Otherwise, unsettled periods are possible early in the 27 Dec UTC-day
 with quiet conditions prevailing by its close.
