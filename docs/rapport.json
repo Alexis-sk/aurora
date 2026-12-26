@@ -1,16 +1,16 @@
 {
-  "generated_utc": "2026-12-26T04:06:41+00:00",
+  "generated_utc": "2026-12-26T13:06:54+00:00",
   "status": "ras",
   "test": false,
   "saturday": "2026-12-26",
   "kp_max": 3.67,
   "recommendation": {
     "site": "Tromsø",
-    "score": 0.31184794401057436
+    "score": 0.27849118377522397
   },
-  "data_generated_utc": "2026-12-26T04:05:59.527674+00:00",
+  "data_generated_utc": "2026-12-26T13:06:10.208697+00:00",
   "title": "RAS aurores : Kp max nuit de samedi = 3,67, pas d'envoi.",
-  "summary": "Pour la nuit de ce samedi 26/12 au dimanche 27/12, le NOAA prévoit un Kp maximal de 3,67, sous le seuil d'alerte de 4 : aucune analyse n'est envoyée.",
+  "summary": "Pour la nuit de ce soir, du 26/12 au 27/12, le NOAA prévoit un Kp maximal de 3,67, sous le seuil de 4 : pas d'analyse détaillée.",
   "sections": [],
   "sources": []
 }
