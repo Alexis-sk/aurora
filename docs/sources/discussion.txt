@@ -1,49 +1,44 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 27 1230 UTC
+:Issued: 2026 Dec 28 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
 Solar activity was at low levels. The largest event was a C2.3 flare at
-27/1048 UTC from a source beyond the NE limb. Slight development was
-observed in Regions 4598 (N17E11, Cro/beta) and 4599 (S05E49, Cso/beta),
-while the remaining regions were stable. A new sunspot was observed
-crossing the eastern limb near N06, however, this area remained
-unnumbered pending additional observation. No Earth-directed CMEs were
-identified in available coronagraph imagery.
+27/1048 UTC from an unnumbered source on the NE limb. Newly numbered
+Region 4601 (N06E72, Hsx/alpha) was mostly quiet. Only minor changes
+were observed in the other five numbered spotted regions on the visible
+disk. No Earth-directed CMEs were identified in available coronagraph
+imagery.
 
 .Forecast...
 Solar activity is likely to be at low levels with C-class flare activity
-on 27-29 Dec.
+likely over 28-30 Dec.
 
 Energetic Particle
 
 .24 hr Summary...
 The greater than 2 MeV electron flux reached high levels with a peak
-flux of 7,434 pfu at 26/1605 UTC. The greater than 10 MeV proton flux
+flux of 4,492 pfu at 27/1530 UTC. The greater than 10 MeV proton flux
 remained at background levels.
 
 .Forecast...
 The greater than 2 MeV electron flux is expected to reach high levels on
-27-29 Dec. The greater than 10 MeV proton flux is expected to remain at
-background levels through 29 Dec.
+28-30 Dec. The greater than 10 MeV proton flux is expected to remain at
+background levels through 30 Dec.
 
 Solar Wind
 
 .24 hr Summary...
-The solar wind environment returned to background levels this period.
-Total magnetic field (Bt) was at or below 6 nT, and no significant
-periods of southward Bz were observed. Solar wind speeds gradually
-decreased from a peak of around 450 km/s early in the period to around
-380 km/s by the end of the period. The phi angle was mostly positive.
+The solar wind environment was at nominal levels. Total magnetic field
+(Bt) was at or below 6 nT, and no significant periods of southward Bz
+were observed. Solar wind speeds were between 357-430 km/s. The phi
+angle was predominantly positive.
 
 .Forecast...
-Over 27 Dec, there is a chance to see some flanking influences from the
-23 Dec CME, however, confidence in this outcome is low. Weakly enhanced
-solar wind conditions are likely on 28 Dec due to anticipated influence
-from a small positive polarity coronal hole. Nominal conditions are
-expected to prevail on 29 Dec.
+Solar wind parameters are expected to persists at nominal over 28-30
+Dec.
 
 Geospace
 
@@ -51,8 +46,5 @@ Geospace
 The geomagnetic field was quiet.
 
 .Forecast...
-An isolated active period is possible on 27 Dec due to the potential for
-flanking influences from the aforementioned 23 Dec CME, otherwise mostly
-quiet conditions are expected to prevail. Quiet to unsettled levels are
-likely on 28 Dec due to a small positive polarity CH HSS. Quiet
-conditions are expected on 29 Dec.
+The geomagnetic field is likely to be at mostly quiet levels over 28-30
+Dec.
