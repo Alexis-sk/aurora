@@ -1,5 +1,5 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 29 0030 UTC
+:Issued: 2026 Dec 29 1230 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
@@ -50,5 +50,5 @@ The geomagnetic field was quiet in the past 24h, with an isolated period
 of unsettled levels between 28/1500-1800 UTC.
 
 .Forecast...
-The geomagnetic field is likely to be at mostly quiet over 29-30 Dec,
-with unsettled levels on 31 Dec due to the onset of a -CH/HSS effects.
+The geomagnetic field is expected to be at G1 (Minor) storm levels on 29
+Dec. Unsettled to active levels are expected on 30-31 Dec.
