@@ -1,16 +1,16 @@
 {
-  "generated_utc": "2026-12-31T04:07:15+00:00",
+  "generated_utc": "2026-12-31T13:06:54+00:00",
   "status": "ras",
   "test": false,
   "saturday": "2027-01-02",
   "kp_max": 2.33,
   "recommendation": {
     "site": "Grindavík",
-    "score": 0.48000000000000004
+    "score": 0.5493333333333335
   },
-  "data_generated_utc": "2026-12-31T04:06:04.669017+00:00",
-  "title": "RAS aurores : Kp max nuit de samedi = 2.33, pas d'envoi.",
-  "summary": "Le NOAA prévoit un Kp maximal de 2,33 pour la nuit du samedi 02/01 au dimanche 03/01 (prévision encore partielle) : pas d'analyse ni d'envoi.",
+  "data_generated_utc": "2026-12-31T13:06:04.362290+00:00",
+  "title": "RAS aurores : Kp max nuit de samedi = 2,33, pas d'envoi.",
+  "summary": "Pour la nuit du samedi 02/01 au dimanche 03/01, le NOAA prévoit un Kp maximal de 2,33, sous le seuil de 4 : aucune analyse n'est nécessaire (prévision encore partielle sur cette nuit).",
   "sections": [],
   "sources": []
 }
