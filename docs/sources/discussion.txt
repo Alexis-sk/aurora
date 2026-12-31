@@ -1,63 +1,69 @@
 :Product: Forecast Discussion
-:Issued: 2026 Dec 30 1230 UTC
+:Issued: 2026 Dec 31 0030 UTC
 # Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center
 #
 Solar Activity
 
 .24 hr Summary...
-Solar activity continued at low levels with the largest flare a C3.0
-peaked at 29/0507 UTC from Region 4602 (N20E53, Bxo/beta). Even though
-this Active Region is unimpressive in terms of sunspot classification,
-it includes a large and active plage area, responsible for most of the
-C-level activity in the past 3 days. A new Region was numbered during
-the day: Region 4603 (S03E78, Hsx/alpha) and the remaining 5 regions
-were stable or decaying.
+Solar activity continued at low levels with 8 active regions on the
+visible disk, including the new Region 4604 (S12E04, Bxo/beta). The
+three largest flares of the period were accompanied by Type-II radio
+sweeps that enabled the initial estimation of the corresponding
+eruptions velocities: a C3.7/1n at 30/0217 UTC (est. velocity of 944
+km/s) and a C8.8 at 30/2102 UTC (est. velocity of 1,097 km/s) from
+Region 4600 (N09E19, Dso/beta), and a C3.8/Sf at 30/1309 UTC (est.
+velocity of 285 km/s) from Region 4602 (N20E38, Axx/alpha). The sunspots
+of Region 4602 are simple and small, but integrate an active plage area.
+Region 4600 became more complex magnetically while the remaining regions
+were stable or decaying during the period.
 
-A 20-degree long filament centered near S15E40 erupted around 29/1830
-UTC resulting in a fast CME first observed in CCOR-1 imagery at 29/1945
-UTC. Initial analysis of this event indicates a relatively weak glancing
-blow on 01 January is possible as a bulk of the material misses well
-behind Earths orbit. However, further modeling is ongoing as of the
-time of this writing.
+No Earth-directed CMEs were observed yet in association with those
+Type-II radio bursts. A CME was observed emerging the NW edge of the
+CCOR-2 occultor disk at 30/1704 UTC, but since it was originated mostly
+beyond the solar limb, no impact on Earth is expected. The latest
+analysis of the 29 Dec CME trajectory suggest a weak glancing blow
+affecting the Geospace on 01 Jan.
 
 .Forecast...
-Solar activity is likely to remain at low levels through 01 Jan.
+Solar activity is likely to remain at low levels through 02 Jan.
 
 Energetic Particle
 
 .24 hr Summary...
-The greater than 2 MeV electron flux dropped below 1,000 pfu threshold
-around 28/2140 UTC and did not exceed it in the past 24h. The greater
-than 10 MeV proton flux remained at background levels.
+The greater than 2 MeV electron flux reached high levels at 30/1700 UTC
+and oscillated around the 1,000 pfu threshold for few hours (peak flux
+of 1,184 pfu at 18:50 UTC). The greater than 10 MeV proton flux remained
+at background levels.
 
 .Forecast...
-The greater than 2 MeV electron flux is expected to reach high levels on
-30 Dec, briefly returning to moderate levels on 31 Dec. High levels are
-anticipated for 01 Jan. The greater than 10 MeV proton flux is expected
-to remain at background levels through 01 Jan.
+The greater than 2 MeV electron flux is expected be at moderate levels
+on 31 Dec, reaching high levels on 01-02 Jan. The greater than 10 MeV
+proton flux is expected to remain at background levels through 01 Jan.
 
 Solar Wind
 
 .24 hr Summary...
-The solar wind parameters reflected the influences of a negative
-polarity coronal hole high speed stream near Earth, with solar wind
-speeds increasing from 400 km/s up to above 600 km/s at the end of the
-reported period. Total magnetic field (Bt) was around 5 nT most of the
-day, with an intensification around 29/0610 UTC, reaching a peak of 18
-nT. A sustained period of southward Bz (reaching -14 nT at 29/0513 UTC)
-was observed prior to this Bt increase. The Phi angle indicated that
-Earth was mostly in the negative sector of the Parker Spiral.
+The solar wind parameters continued to reflect the influences of a
+negative polarity coronal hole high speed stream near Earth, with solar
+wind speeds oscillating around 600 km/s and Phi angle indicating
+negative sector most of the period. Total magnetic field (Bt) was around
+5 nT most of the day, with peak of 11 nT at 30/0734 UTC. Bz north-south
+component was between +/- 5nT, with isolated periods of sustained
+southward Bz below that level ( the minimum was -8 nT at 30/0451 UTC).
 
 .Forecast...
 Solar wind parameters are expected to remain disturbed by the -CH HSS
-through 01 Jan.
+and potential glancing impact of the 29 Dec CME on 31 Dec and 01 Jan.
+Reduced disturbances near Earth are anticipated on 02 Jan, as the - CH
+HSS influences wanes.
 
 Geospace
 
 .24 hr Summary...
-The geomagnetic activity reached Active levels during isolated synoptic
-periods: 29/0600-0900 UTC and 29/2100-2359 UTC.
+The geomagnetic activity was unsettled to active during the period.
 
 .Forecast...
 The geomagnetic activity is likely to reach G1 (Minor) storm levels on
-30 Dec. Unsettled to active levels are expected on 30 Dec and 01 Jan.
+31 Dec and 01 Jan due to the -CH HSS influences and potential impact of
+the 29 Dec CME. Unsettled levels are expected on 02 Jan as the -CH HSS
+influences wanes.
